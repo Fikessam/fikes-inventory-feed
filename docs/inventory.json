@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:05:16.652Z",
+  "generated_at": "2026-12-14T13:49:56.806Z",
   "pixel_id": "911722818604064",
   "dealer_address": {
     "street": "771 Military St N",
@@ -8,29 +8,25 @@
     "zip": "35570",
     "country": "US"
   },
-  "total_vehicles": 80,
-  "new_count": 30,
-  "used_count": 50,
-  "no_image_count": 18,
+  "total_vehicles": 77,
+  "new_count": 28,
+  "used_count": 49,
+  "no_image_count": 14,
   "no_image_vins": [
     "3D7MX48CX6G233591",
     "KNDJP3A51G7332252",
-    "1GCPSBEK3T1336769",
     "2GCUKDED8T1253106",
-    "1GNEVJKS6VJ198863",
     "KL79MPSP1TB352699",
     "KL79MVSL2TB354897",
     "1GCPSBEE1V1120321",
-    "1GNERGKS3VJ203296",
-    "1GNS6PKD6VR185231",
     "YS3FD46Y371115885",
-    "19XFB2F57EE011465",
-    "1G1ZD5EU7BF166285",
     "3GNKBCRS1MS535272",
     "3GCUKDEM2VG124014",
     "1GNS5NKD8VR197677",
-    "2GNAXJEV5L6163336",
-    "KL79MYSL0VB017052"
+    "KL79MYSL0VB017052",
+    "1GNSKPKD0NR329707",
+    "2GNALCEK6H6231504",
+    "3GCUKREC8FG112438"
   ],
   "no_days_in_stock_count": 0,
   "no_days_in_stock_vins": [],
@@ -53,7 +49,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24574B",
-      "days_in_stock": 264,
+      "days_in_stock": 266,
       "date_first_on_lot": "2026-03-23",
       "pricing": {
         "msrp": null,
@@ -122,7 +118,7 @@
       "fuel_type": null,
       "body_style": "Extended Cargo Van 170\" WB AWD",
       "stock_number": "24461",
-      "days_in_stock": 315,
+      "days_in_stock": 317,
       "date_first_on_lot": "2026-01-31",
       "pricing": {
         "msrp": null,
@@ -178,7 +174,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24513",
-      "days_in_stock": 298,
+      "days_in_stock": 300,
       "date_first_on_lot": "2026-02-17",
       "pricing": {
         "msrp": 68238,
@@ -241,7 +237,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24551",
-      "days_in_stock": 284,
+      "days_in_stock": 286,
       "date_first_on_lot": "2026-03-03",
       "pricing": {
         "msrp": 70730,
@@ -309,7 +305,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24638",
-      "days_in_stock": 241,
+      "days_in_stock": 243,
       "date_first_on_lot": "2026-04-15",
       "pricing": {
         "msrp": null,
@@ -376,7 +372,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24608A",
-      "days_in_stock": 228,
+      "days_in_stock": 230,
       "date_first_on_lot": "2026-04-28",
       "pricing": {
         "msrp": null,
@@ -444,7 +440,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24702",
-      "days_in_stock": 225,
+      "days_in_stock": 227,
       "date_first_on_lot": "2026-05-01",
       "pricing": {
         "msrp": 24925,
@@ -513,20 +509,20 @@
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
       "stock_number": "24710",
-      "days_in_stock": 199,
+      "days_in_stock": 201,
       "date_first_on_lot": "2026-05-27",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 61194,
-        "fikes_price": 60795,
+        "net_price_with_dealer_fees": 60194,
+        "fikes_price": 59995,
         "price_source": {
           "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": 60795,
+      "price": 59995,
       "images": [
         "https://vini.gm.com/realimages/1GTUUGEL2TZ157210/0021793.jpeg",
         "https://vini.gm.com/realimages/1GTUUGEL2TZ157210/a7ea1c5.jpeg",
@@ -591,7 +587,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24700",
-      "days_in_stock": 198,
+      "days_in_stock": 200,
       "date_first_on_lot": "2026-05-28",
       "pricing": {
         "msrp": null,
@@ -657,7 +653,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24726",
-      "days_in_stock": 196,
+      "days_in_stock": 198,
       "date_first_on_lot": "2026-05-30",
       "pricing": {
         "msrp": 26425,
@@ -725,20 +721,20 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24720",
-      "days_in_stock": 193,
+      "days_in_stock": 195,
       "date_first_on_lot": "2026-06-02",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 30194,
-        "fikes_price": 29295,
+        "net_price_with_dealer_fees": 29794,
+        "fikes_price": 29595,
         "price_source": {
           "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": 29295,
+      "price": 29595,
       "images": [
         "https://vini.gm.com/realimages/1GNEVGKW8PJ266749/6ddd05f.jpeg",
         "https://vini.gm.com/realimages/1GNEVGKW8PJ266749/2ebea68.jpeg",
@@ -793,19 +789,19 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24717",
-      "days_in_stock": 183,
+      "days_in_stock": 185,
       "date_first_on_lot": "2026-06-12",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": null,
-        "fikes_price": 15694,
+        "fikes_price": 15794,
         "price_source": {
           "fikesPrice": "dom"
         }
       },
-      "price": 15694,
+      "price": 15794,
       "images": [
         "https://vehicle-images.carscommerce.inc/3c98-110005974/ZACNJDAB6MPN23935/thumbnails/large/ed147a8fdff21e089c3b0a26560cf319.webp",
         "https://vehicle-images.carscommerce.inc/3c98-110005974/ZACNJDAB6MPN23935/ed147a8fdff21e089c3b0a26560cf319.webp",
@@ -862,20 +858,20 @@
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
       "stock_number": "24764",
-      "days_in_stock": 176,
+      "days_in_stock": 178,
       "date_first_on_lot": "2026-06-19",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 47594,
-        "fikes_price": 47195,
+        "net_price_with_dealer_fees": 47194,
+        "fikes_price": 46995,
         "price_source": {
           "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": 47195,
+      "price": 46995,
       "images": [
         "https://vini.gm.com/realimages/3GCUDFEL3RG306887/87a2e4c.jpeg",
         "https://vini.gm.com/realimages/3GCUDFEL3RG306887/602ca42.jpeg",
@@ -935,13 +931,13 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24763",
-      "days_in_stock": 176,
+      "days_in_stock": 178,
       "date_first_on_lot": "2026-06-19",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 15694,
+        "net_price_with_dealer_fees": 15994,
         "fikes_price": 13895,
         "price_source": {
           "fikesPrice": "dom",
@@ -1000,7 +996,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24652",
-      "days_in_stock": 233,
+      "days_in_stock": 235,
       "date_first_on_lot": "2026-04-23",
       "pricing": {
         "msrp": null,
@@ -1065,7 +1061,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24819",
-      "days_in_stock": 172,
+      "days_in_stock": 174,
       "date_first_on_lot": "2026-06-23",
       "pricing": {
         "msrp": 72460,
@@ -1139,7 +1135,7 @@
       "fuel_type": null,
       "body_style": "Quad Cab 8' Box",
       "stock_number": "24553M",
-      "days_in_stock": 150,
+      "days_in_stock": 152,
       "date_first_on_lot": "2026-07-15",
       "pricing": {
         "msrp": null,
@@ -1172,19 +1168,19 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "24790",
-      "days_in_stock": 143,
+      "days_in_stock": 145,
       "date_first_on_lot": "2026-07-22",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": null,
-        "fikes_price": 19194,
+        "fikes_price": 18194,
         "price_source": {
           "fikesPrice": "dom"
         }
       },
-      "price": 19194,
+      "price": 18194,
       "images": [
         "https://vehicle-images.carscommerce.inc/5e52-110005974/5YFB4MDE9RP133398/thumbnails/large/ee6adefce77850e7f5b063cbfa2b1a47.webp",
         "https://vehicle-images.carscommerce.inc/5e52-110005974/5YFB4MDE9RP133398/ee6adefce77850e7f5b063cbfa2b1a47.webp",
@@ -1238,7 +1234,7 @@
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
       "stock_number": "24839",
-      "days_in_stock": 142,
+      "days_in_stock": 144,
       "date_first_on_lot": "2026-07-23",
       "pricing": {
         "msrp": null,
@@ -1312,7 +1308,7 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "24827",
-      "days_in_stock": 141,
+      "days_in_stock": 143,
       "date_first_on_lot": "2026-07-24",
       "pricing": {
         "msrp": null,
@@ -1379,7 +1375,7 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "24830",
-      "days_in_stock": 126,
+      "days_in_stock": 128,
       "date_first_on_lot": "2026-08-08",
       "pricing": {
         "msrp": null,
@@ -1447,7 +1443,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24891",
-      "days_in_stock": 126,
+      "days_in_stock": 128,
       "date_first_on_lot": "2026-08-08",
       "pricing": {
         "msrp": 76220,
@@ -1523,7 +1519,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24806A",
-      "days_in_stock": 122,
+      "days_in_stock": 124,
       "date_first_on_lot": "2026-08-12",
       "pricing": {
         "msrp": null,
@@ -1586,20 +1582,20 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24878",
-      "days_in_stock": 120,
+      "days_in_stock": 122,
       "date_first_on_lot": "2026-08-14",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 23894,
-        "fikes_price": 23695,
+        "net_price_with_dealer_fees": 24194,
+        "fikes_price": 23995,
         "price_source": {
           "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": 23695,
+      "price": 23995,
       "images": [
         "https://vini.gm.com/realimages/3GNAXNEG6RL134859/2126ad2.jpeg",
         "https://vini.gm.com/realimages/3GNAXNEG6RL134859/cd6cf3b.jpeg",
@@ -1654,20 +1650,20 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24869",
-      "days_in_stock": 127,
+      "days_in_stock": 129,
       "date_first_on_lot": "2026-08-07",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 21494,
-        "fikes_price": 21495,
+        "net_price_with_dealer_fees": 21194,
+        "fikes_price": 20995,
         "price_source": {
           "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": 21495,
+      "price": 20995,
       "images": [
         "https://vini.gm.com/realimages/KL79MPS27RB175945/11d78c5.jpeg",
         "https://vini.gm.com/realimages/KL79MPS27RB175945/8c869ce.jpeg",
@@ -1702,86 +1698,6 @@
       ]
     },
     {
-      "vin": "2GC4KNEY3T1229837",
-      "condition": "new",
-      "year": "2026",
-      "make": "Chevrolet",
-      "model": "Silverado 2500",
-      "trim": "HD LT Four Wheel Drive Crew Cab",
-      "title": "New 2026 Chevrolet Silverado 2500 HD LT Four Wheel Drive Crew Cab",
-      "url": "https://www.fikeschevy.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-2gc4kney3t1229837/",
-      "exterior_color": "Summit White",
-      "interior_color": "Gideon/Very Dark Atmosphere, Leather-appointed front outboard seat trim",
-      "drivetrain": "Four Wheel Drive",
-      "transmission": "Automatic",
-      "engine": "6.6L Duramax Turbo-Diesel V8 engine",
-      "mileage": 12,
-      "fuel_type": null,
-      "body_style": null,
-      "stock_number": "24896",
-      "days_in_stock": 115,
-      "date_first_on_lot": "2026-08-19",
-      "pricing": {
-        "msrp": 78545,
-        "sales_event_discount": 5000,
-        "net_price": null,
-        "net_price_with_dealer_fees": 68544,
-        "fikes_price": null,
-        "price_source": {
-          "msrp": "dom",
-          "salesEvent": "dom",
-          "netWithFees": "dom"
-        }
-      },
-      "price": 68544,
-      "images": [
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/d3f3893.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/6b6b541.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/a4a56d6.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/eaccf92.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/126d08f.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/a61393c.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/21c9bbe.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/6cf71c4.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/8a221bf.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/b93ae1d.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/4e022ee.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/e9dc283.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/d4dab0a.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/3c1b228.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/6667d43.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/7ed6f12.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/f8c1087.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/6ef5696.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/0355874.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/8094f63.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/0065423.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/34c9b7a.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/2e8f661.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/cadaf67.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/b4d69f3.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/8fb20b9.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/f6c8031.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/b657945.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/f90a61d.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/9e724a1.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/823106a.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/9e8fe97.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/d6506c0.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/e46e39d.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/1833b83.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/2fd95b3.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/32f0044.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/b41281b.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/c52a440.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/9819a33.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/01b5469.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/14afad6.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/db4e37a.jpeg",
-        "https://vini.gm.com/realimages/2GC4KNEY3T1229837/3d3478f.jpeg"
-      ]
-    },
-    {
       "vin": "1GNERGKSXVJ134218",
       "condition": "new",
       "year": "2027",
@@ -1799,7 +1715,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24895",
-      "days_in_stock": 108,
+      "days_in_stock": 110,
       "date_first_on_lot": "2026-08-26",
       "pricing": {
         "msrp": 44489,
@@ -1872,7 +1788,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24606",
-      "days_in_stock": 249,
+      "days_in_stock": 251,
       "date_first_on_lot": "2026-04-07",
       "pricing": {
         "msrp": null,
@@ -1938,13 +1854,13 @@
       "fuel_type": null,
       "body_style": "Hatchback",
       "stock_number": "24842",
-      "days_in_stock": 140,
+      "days_in_stock": 142,
       "date_first_on_lot": "2026-07-25",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 11094,
+        "net_price_with_dealer_fees": 11194,
         "fikes_price": 13895,
         "price_source": {
           "fikesPrice": "dom",
@@ -2006,7 +1922,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24688B",
-      "days_in_stock": 139,
+      "days_in_stock": 141,
       "date_first_on_lot": "2026-07-26",
       "pricing": {
         "msrp": null,
@@ -2072,7 +1988,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24919",
-      "days_in_stock": 99,
+      "days_in_stock": 101,
       "date_first_on_lot": "2026-09-04",
       "pricing": {
         "msrp": 54305,
@@ -2145,7 +2061,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24920",
-      "days_in_stock": 100,
+      "days_in_stock": 102,
       "date_first_on_lot": "2026-09-03",
       "pricing": {
         "msrp": 54305,
@@ -2217,19 +2133,19 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "24843",
-      "days_in_stock": 93,
+      "days_in_stock": 95,
       "date_first_on_lot": "2026-09-10",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": null,
-        "fikes_price": 18594,
+        "fikes_price": 18194,
         "price_source": {
           "fikesPrice": "dom"
         }
       },
-      "price": 18594,
+      "price": 18194,
       "images": [
         "https://vehicle-images.carscommerce.inc/e370-110005974/KMHLM4DG0RU828776/thumbnails/large/b56192a779f7fcdac60ae30089056416.webp",
         "https://vehicle-images.carscommerce.inc/e370-110005974/KMHLM4DG0RU828776/b56192a779f7fcdac60ae30089056416.webp",
@@ -2265,76 +2181,6 @@
       ]
     },
     {
-      "vin": "3GCPDCED1NG667887",
-      "condition": "used",
-      "year": "2022",
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "trim": "Custom Trail Boss Four Wheel Drive Crew Cab",
-      "title": "Pre-Owned 2022 Chevrolet Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
-      "url": "https://www.fikeschevy.com/inventory/used-2022-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcpdced1ng667887/",
-      "exterior_color": "SAND DUNE METALLIC",
-      "interior_color": "JET BLACK, CLOTH SEAT TRIM",
-      "drivetrain": "Four Wheel Drive",
-      "transmission": "Automatic",
-      "engine": "Engine: 5.3L, EcoTec3 V-8, DI, Dynamic Fuel Mgt, V V T",
-      "mileage": 177572,
-      "fuel_type": null,
-      "body_style": "Crew Cab Pickup",
-      "stock_number": "24861B",
-      "days_in_stock": 92,
-      "date_first_on_lot": "2026-09-11",
-      "pricing": {
-        "msrp": null,
-        "sales_event_discount": null,
-        "net_price": null,
-        "net_price_with_dealer_fees": 22694,
-        "fikes_price": 22495,
-        "price_source": {
-          "fikesPrice": "dom",
-          "netWithFees": "dom"
-        }
-      },
-      "price": 22495,
-      "images": [
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/04ccf32.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/cd52d1a.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/45a1bba.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/58d0d24.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/69a9b76.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/714c16b.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/c864acd.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/e0e9af4.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/0f01e13.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/327f2a4.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/250223a.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/9840008.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/9db9d0f.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/a0293de.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/3d15ffb.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/6a90f8d.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/7f6cb60.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/6f38dec.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/793acd5.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/dfe72bc.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/92d0733.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/bfda9b8.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/712de31.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/a1f2571.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/8cb3431.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/77026ea.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/42f0201.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/35438ad.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/156763c.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/a740485.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/c37d08b.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/6bec521.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/331e6f3.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/43d85b5.jpeg",
-        "https://vini.gm.com/realimages/3GCPDCED1NG667887/e9752a1.jpeg"
-      ]
-    },
-    {
       "vin": "KL77LHEP0TC287978",
       "condition": "new",
       "year": "2026",
@@ -2352,7 +2198,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25001",
-      "days_in_stock": 59,
+      "days_in_stock": 61,
       "date_first_on_lot": "2026-10-14",
       "pricing": {
         "msrp": 24995,
@@ -2420,20 +2266,20 @@
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
       "stock_number": "24865",
-      "days_in_stock": 130,
+      "days_in_stock": 132,
       "date_first_on_lot": "2026-08-04",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 17194,
-        "fikes_price": 16995,
+        "net_price_with_dealer_fees": 16894,
+        "fikes_price": 16695,
         "price_source": {
           "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": 16995,
+      "price": 16695,
       "images": [
         "https://vini.gm.com/realimages/1GCGSBEN1L1132546/23ffbb2.jpeg",
         "https://vini.gm.com/realimages/1GCGSBEN1L1132546/851e94a.jpeg",
@@ -2489,7 +2335,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24965",
-      "days_in_stock": 74,
+      "days_in_stock": 76,
       "date_first_on_lot": "2026-09-29",
       "pricing": {
         "msrp": 26425,
@@ -2559,7 +2405,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25005",
-      "days_in_stock": 73,
+      "days_in_stock": 75,
       "date_first_on_lot": "2026-09-30",
       "pricing": {
         "msrp": 24925,
@@ -2627,20 +2473,20 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24964",
-      "days_in_stock": 73,
+      "days_in_stock": 75,
       "date_first_on_lot": "2026-09-30",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 44194,
-        "fikes_price": 43995,
+        "net_price_with_dealer_fees": 43194,
+        "fikes_price": 42995,
         "price_source": {
           "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": 43995,
+      "price": 42995,
       "images": [
         "https://vini.gm.com/realimages/1GKS1DKL7MR266416/ebe60b7.jpeg",
         "https://vini.gm.com/realimages/1GKS1DKL7MR266416/5eca96f.jpeg",
@@ -2711,17 +2557,17 @@
       "fuel_type": null,
       "body_style": "Hatchback",
       "stock_number": "24962",
-      "days_in_stock": 73,
+      "days_in_stock": 75,
       "date_first_on_lot": "2026-09-30",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": null,
-        "fikes_price": 77995,
+        "fikes_price": null,
         "price_source": {}
       },
-      "price": 77995,
+      "price": null,
       "images": []
     },
     {
@@ -2742,7 +2588,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24997",
-      "days_in_stock": 73,
+      "days_in_stock": 75,
       "date_first_on_lot": "2026-09-30",
       "pricing": {
         "msrp": 57435,
@@ -2812,7 +2658,7 @@
       "fuel_type": null,
       "body_style": "Passenger Van",
       "stock_number": "24915",
-      "days_in_stock": 71,
+      "days_in_stock": 73,
       "date_first_on_lot": "2026-10-02",
       "pricing": {
         "msrp": null,
@@ -2884,7 +2730,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24998",
-      "days_in_stock": 73,
+      "days_in_stock": 75,
       "date_first_on_lot": "2026-09-30",
       "pricing": {
         "msrp": 57435,
@@ -2954,7 +2800,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25004",
-      "days_in_stock": 71,
+      "days_in_stock": 73,
       "date_first_on_lot": "2026-10-02",
       "pricing": {
         "msrp": 47805,
@@ -3028,7 +2874,7 @@
       "fuel_type": null,
       "body_style": "2 Door Convertible",
       "stock_number": "24983",
-      "days_in_stock": 67,
+      "days_in_stock": 69,
       "date_first_on_lot": "2026-10-06",
       "pricing": {
         "msrp": null,
@@ -3088,7 +2934,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25038",
-      "days_in_stock": 59,
+      "days_in_stock": 61,
       "date_first_on_lot": "2026-10-14",
       "pricing": {
         "msrp": 52470,
@@ -3159,21 +3005,21 @@
       "mileage": 71557,
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
-      "stock_number": "24553A",
-      "days_in_stock": 61,
+      "stock_number": "24996",
+      "days_in_stock": 63,
       "date_first_on_lot": "2026-10-12",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 43194,
-        "fikes_price": 42995,
+        "net_price_with_dealer_fees": 42194,
+        "fikes_price": 41995,
         "price_source": {
           "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": 42995,
+      "price": 41995,
       "images": [
         "https://vini.gm.com/realimages/3GCUDHEL4NG601499/e47e9e4.jpeg",
         "https://vini.gm.com/realimages/3GCUDHEL4NG601499/675b7ff.jpeg",
@@ -3236,19 +3082,19 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24752A",
-      "days_in_stock": 48,
+      "days_in_stock": 50,
       "date_first_on_lot": "2026-10-25",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": null,
-        "fikes_price": 40194,
+        "fikes_price": 39194,
         "price_source": {
           "fikesPrice": "dom"
         }
       },
-      "price": 40194,
+      "price": 39194,
       "images": [
         "https://vehicle-images.carscommerce.inc/b49f-110005974/1FTFW1E8XPKE80172/thumbnails/large/bfc4ff196622507b91f0bf99ea9f1454.webp",
         "https://vehicle-images.carscommerce.inc/b49f-110005974/1FTFW1E8XPKE80172/bfc4ff196622507b91f0bf99ea9f1454.webp",
@@ -3308,7 +3154,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24953",
-      "days_in_stock": 75,
+      "days_in_stock": 77,
       "date_first_on_lot": "2026-09-28",
       "pricing": {
         "msrp": null,
@@ -3380,20 +3226,20 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24921A",
-      "days_in_stock": 73,
+      "days_in_stock": 75,
       "date_first_on_lot": "2026-09-30",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 43494,
-        "fikes_price": 43295,
+        "net_price_with_dealer_fees": 43194,
+        "fikes_price": 42995,
         "price_source": {
           "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": 43295,
+      "price": 42995,
       "images": [
         "https://vini.gm.com/realimages/1GNSCGKL0PR283870/48bf947.jpeg",
         "https://vini.gm.com/realimages/1GNSCGKL0PR283870/49d3148.jpeg",
@@ -3457,7 +3303,7 @@
       "fuel_type": null,
       "body_style": "Crew Cab",
       "stock_number": "24914",
-      "days_in_stock": 46,
+      "days_in_stock": 48,
       "date_first_on_lot": "2026-10-27",
       "pricing": {
         "msrp": null,
@@ -3526,7 +3372,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "25021",
-      "days_in_stock": 46,
+      "days_in_stock": 48,
       "date_first_on_lot": "2026-10-27",
       "pricing": {
         "msrp": null,
@@ -3597,7 +3443,7 @@
       "fuel_type": null,
       "body_style": "3 Door HB",
       "stock_number": "24995A",
-      "days_in_stock": 46,
+      "days_in_stock": 48,
       "date_first_on_lot": "2026-10-27",
       "pricing": {
         "msrp": null,
@@ -3649,7 +3495,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25034",
-      "days_in_stock": 49,
+      "days_in_stock": 51,
       "date_first_on_lot": "2026-10-24",
       "pricing": {
         "msrp": 66995,
@@ -3718,7 +3564,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25036",
-      "days_in_stock": 70,
+      "days_in_stock": 72,
       "date_first_on_lot": "2026-10-03",
       "pricing": {
         "msrp": 36005,
@@ -3733,7 +3579,40 @@
         }
       },
       "price": 33504,
-      "images": []
+      "images": [
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/c521ae1.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/79bf633.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/d3405e9.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/f0ae1f8.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/eb1b4c2.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/0841e3d.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/677dd2b.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/96e1988.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/71f2dd8.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/4e94ccc.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/f907e64.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/4a4164d.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/8575188.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/358eee5.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/b8db038.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/47b657c.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/4dfe18a.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/144e024.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/8d1fa22.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/b3ff2cd.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/6914799.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/78c0a1a.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/9609f24.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/7b02ac3.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/fb11fff.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/a6ec926.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/adc6807.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/2204845.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/7069764.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/099809e.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/451e3d7.jpeg",
+        "https://vini.gm.com/realimages/1GCPSBEK3T1336769/ab7e71b.jpeg"
+      ]
     },
     {
       "vin": "WA1LAAF72KD043944",
@@ -3753,19 +3632,19 @@
       "fuel_type": null,
       "body_style": "quattro Sport Utility",
       "stock_number": "24923A",
-      "days_in_stock": 39,
+      "days_in_stock": 41,
       "date_first_on_lot": "2026-11-03",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": null,
-        "fikes_price": 15189,
+        "fikes_price": 14494,
         "price_source": {
           "fikesPrice": "dom"
         }
       },
-      "price": 15189,
+      "price": 14494,
       "images": [
         "https://vehicle-images.carscommerce.inc/6e94-110005974/WA1LAAF72KD043944/thumbnails/large/3c81f8f5d8fc76ba0d936c8eb23bbdd1.webp",
         "https://vehicle-images.carscommerce.inc/6e94-110005974/WA1LAAF72KD043944/3c81f8f5d8fc76ba0d936c8eb23bbdd1.webp",
@@ -3824,20 +3703,20 @@
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
       "stock_number": "24576A",
-      "days_in_stock": 162,
+      "days_in_stock": 164,
       "date_first_on_lot": "2026-07-03",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 30094,
-        "fikes_price": 29895,
+        "net_price_with_dealer_fees": 29494,
+        "fikes_price": 29295,
         "price_source": {
           "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": 29895,
+      "price": 29295,
       "images": [
         "https://vini.gm.com/realimages/1GT12REY5KF252263/3f1461b.jpeg",
         "https://vini.gm.com/realimages/1GT12REY5KF252263/c174820.jpeg",
@@ -3894,7 +3773,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25042",
-      "days_in_stock": 93,
+      "days_in_stock": 95,
       "date_first_on_lot": "2026-09-10",
       "pricing": {
         "msrp": 35529,
@@ -3971,7 +3850,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25075",
-      "days_in_stock": 42,
+      "days_in_stock": 44,
       "date_first_on_lot": "2026-10-31",
       "pricing": {
         "msrp": 63265,
@@ -4005,7 +3884,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25074",
-      "days_in_stock": 32,
+      "days_in_stock": 34,
       "date_first_on_lot": "2026-11-10",
       "pricing": {
         "msrp": 59515,
@@ -4019,7 +3898,47 @@
         }
       },
       "price": 60014,
-      "images": []
+      "images": [
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/0c733f6.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/3ceae8d.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/9e0d3bb.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/b5dbb88.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/2fa92d3.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/ad72c38.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/d8b1029.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/9595fe4.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/95ad7c3.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/506f6b4.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/ad01608.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/8ad47f9.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/753a914.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/805697b.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/36a0de7.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/3789927.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/e1aaf9a.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/08c54a0.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/770cc9d.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/f0587e2.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/e7020af.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/d817fe2.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/e9d8896.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/2f80c12.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/a656595.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/ea7b0ab.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/af3c614.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/7f702cf.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/310e739.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/bd5c6c1.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/28a0427.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/f418fa5.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/f279647.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/7ae8752.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/8d2a67f.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/7ed1953.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/db90366.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/71a3148.jpeg",
+        "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/6ceff35.jpeg"
+      ]
     },
     {
       "vin": "KL79MPSP1TB352699",
@@ -4040,7 +3959,7 @@
       "body_style": null,
       "stock_number": "Start Saving Vehicles Today!",
       "days_in_stock": 0,
-      "date_first_on_lot": "2026-12-12",
+      "date_first_on_lot": "2026-12-14",
       "pricing": {
         "msrp": 29575,
         "sales_event_discount": null,
@@ -4074,7 +3993,7 @@
       "body_style": null,
       "stock_number": "Start Saving Vehicles Today!",
       "days_in_stock": 0,
-      "date_first_on_lot": "2026-12-12",
+      "date_first_on_lot": "2026-12-14",
       "pricing": {
         "msrp": 31625,
         "sales_event_discount": null,
@@ -4107,7 +4026,7 @@
       "fuel_type": null,
       "body_style": "2 Door Roadster",
       "stock_number": "25029",
-      "days_in_stock": 24,
+      "days_in_stock": 26,
       "date_first_on_lot": "2026-11-18",
       "pricing": {
         "msrp": null,
@@ -4167,7 +4086,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25073",
-      "days_in_stock": 29,
+      "days_in_stock": 31,
       "date_first_on_lot": "2026-11-13",
       "pricing": {
         "msrp": 36780,
@@ -4201,7 +4120,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25072",
-      "days_in_stock": 28,
+      "days_in_stock": 30,
       "date_first_on_lot": "2026-11-14",
       "pricing": {
         "msrp": 47470,
@@ -4215,7 +4134,46 @@
         }
       },
       "price": 47969,
-      "images": []
+      "images": [
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/8270b0e.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/a49dc17.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/c1d4fb5.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/4adf538.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/8bb2145.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/c89e578.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/9eda59f.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/c1a6349.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/1cff84c.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/ea6b012.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/cc53cc9.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/6d7526f.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/bb80222.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/8148e77.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/c4617f7.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/308acaa.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/6dab2ff.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/2613ae4.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/264e3ba.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/999aac0.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/88e88ce.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/8ab19c6.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/7b2720f.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/7473c7b.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/8b2525c.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/e2be6a5.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/fc52880.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/e3b76e1.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/9cad86d.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/ea57d53.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/4fb64b8.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/9f3627b.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/53a4718.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/4f99a5f.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/3510f94.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/2141baf.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/42d2aa3.jpeg",
+        "https://vini.gm.com/realimages/1GNERGKS3VJ203296/a6127c7.jpeg"
+      ]
     },
     {
       "vin": "5FNYF5H26NB032447",
@@ -4235,7 +4193,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24872B",
-      "days_in_stock": 22,
+      "days_in_stock": 24,
       "date_first_on_lot": "2026-11-20",
       "pricing": {
         "msrp": null,
@@ -4292,40 +4250,6 @@
       ]
     },
     {
-      "vin": "1GNS6PKD6VR185231",
-      "condition": "new",
-      "year": "2027",
-      "make": "Chevrolet",
-      "model": "Tahoe",
-      "trim": "Z71 Four Wheel Drive SUV",
-      "title": "New 2027 Chevrolet Tahoe Z71 Four Wheel Drive SUV",
-      "url": "https://www.fikeschevy.com/inventory/new-2027-chevrolet-tahoe-z71-four-wheel-drive-suv-1gns6pkd6vr185231/",
-      "exterior_color": "White Sands",
-      "interior_color": "Gideon/Very Dark Atmosphere, Leather-Appointed seating surfaces",
-      "drivetrain": "Four Wheel Drive",
-      "transmission": "Automatic",
-      "engine": "5.3L V8 engine",
-      "mileage": 12,
-      "fuel_type": null,
-      "body_style": null,
-      "stock_number": "25071",
-      "days_in_stock": 18,
-      "date_first_on_lot": "2026-11-24",
-      "pricing": {
-        "msrp": 79915,
-        "sales_event_discount": null,
-        "net_price": null,
-        "net_price_with_dealer_fees": 80414,
-        "fikes_price": null,
-        "price_source": {
-          "msrp": "dom",
-          "netWithFees": "dom"
-        }
-      },
-      "price": 80414,
-      "images": []
-    },
-    {
       "vin": "1G6DJ5RKXP0106274",
       "condition": "used",
       "year": "2023",
@@ -4343,17 +4267,20 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "25058A",
-      "days_in_stock": 17,
+      "days_in_stock": 19,
       "date_first_on_lot": "2026-11-25",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 26894,
+        "fikes_price": 26695,
+        "price_source": {
+          "fikesPrice": "dom",
+          "netWithFees": "dom"
+        }
       },
-      "price": null,
+      "price": 26695,
       "images": [
         "https://vini.gm.com/realimages/1G6DJ5RKXP0106274/d9faf01.jpeg",
         "https://vini.gm.com/realimages/1G6DJ5RKXP0106274/c50932d.jpeg",
@@ -4412,19 +4339,19 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "24987B",
-      "days_in_stock": 51,
+      "days_in_stock": 53,
       "date_first_on_lot": "2026-10-22",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": null,
-        "fikes_price": 22094,
+        "fikes_price": 22694,
         "price_source": {
           "fikesPrice": "dom"
         }
       },
-      "price": 22094,
+      "price": 22694,
       "images": [
         "https://vehicle-images.carscommerce.inc/9856-110005974/58ABZ1B19KU047229/thumbnails/large/454a76aa3e4e07256089fa9bfe07c7a9.webp",
         "https://vehicle-images.carscommerce.inc/9856-110005974/58ABZ1B19KU047229/454a76aa3e4e07256089fa9bfe07c7a9.webp",
@@ -4484,7 +4411,7 @@
       "fuel_type": null,
       "body_style": "4 Door Sedan",
       "stock_number": "25061",
-      "days_in_stock": 13,
+      "days_in_stock": 15,
       "date_first_on_lot": "2026-11-29",
       "pricing": {
         "msrp": null,
@@ -4517,19 +4444,20 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "25043",
-      "days_in_stock": 37,
+      "days_in_stock": 39,
       "date_first_on_lot": "2026-11-05",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": 17194,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 19694,
+        "fikes_price": 19495,
         "price_source": {
+          "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": null,
+      "price": 19495,
       "images": [
         "https://vini.gm.com/realimages/3GNKBBRA6MS516234/98315c4.jpeg",
         "https://vini.gm.com/realimages/3GNKBBRA6MS516234/c1c1594.jpeg",
@@ -4589,7 +4517,7 @@
       "fuel_type": null,
       "body_style": "Crew Cab 5.7' Bed",
       "stock_number": "25002A",
-      "days_in_stock": 36,
+      "days_in_stock": 38,
       "date_first_on_lot": "2026-11-06",
       "pricing": {
         "msrp": null,
@@ -4644,68 +4572,6 @@
       ]
     },
     {
-      "vin": "19XFB2F57EE011465",
-      "condition": "used",
-      "year": "2014",
-      "make": "Honda",
-      "model": "Civic",
-      "trim": "Sedan 4dr CVT LX FWD Sedan 4 Dr.",
-      "title": "Pre-Owned 2014 Honda Civic Sedan 4dr CVT LX FWD Sedan 4 Dr.",
-      "url": "https://www.fikeschevy.com/inventory/used-2014-honda-civic-sedan-4dr-cvt-lx-fwd-sedan-4-dr-19xfb2f57ee011465/",
-      "exterior_color": "Silver",
-      "interior_color": "Reclining Front Bucket Seats -inc: driver's seat w/manual height adjustment and adjustable head restraints",
-      "drivetrain": "FWD",
-      "transmission": "Continuously Variable (CVT)",
-      "engine": "1.8L I-4 SOHC 16-Valve i-VTEC",
-      "mileage": 180201,
-      "fuel_type": null,
-      "body_style": "Sedan",
-      "stock_number": "25076",
-      "days_in_stock": 8,
-      "date_first_on_lot": "2026-12-04",
-      "pricing": {
-        "msrp": null,
-        "sales_event_discount": null,
-        "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
-      },
-      "price": null,
-      "images": []
-    },
-    {
-      "vin": "1G1ZD5EU7BF166285",
-      "condition": "used",
-      "year": "2011",
-      "make": "Chevrolet",
-      "model": "Malibu",
-      "trim": "LT w/2LT Front Wheel Drive Sedan",
-      "title": "Pre-Owned 2011 Chevrolet Malibu LT w/2LT Front Wheel Drive Sedan",
-      "url": "https://www.fikeschevy.com/inventory/used-2011-chevrolet-malibu-lt-w2lt-front-wheel-drive-sedan-1g1zd5eu7bf166285/",
-      "exterior_color": "Summit White",
-      "interior_color": "TITANIUM, ULTRALUX SEAT TRIM",
-      "drivetrain": "Front Wheel Drive",
-      "transmission": "Automatic",
-      "engine": "Engine Ecotec 2.4L I4, DOHC--E85 Compatible",
-      "mileage": 199124,
-      "fuel_type": null,
-      "body_style": "4 Door Sedan",
-      "stock_number": "24894A",
-      "days_in_stock": 8,
-      "date_first_on_lot": "2026-12-04",
-      "pricing": {
-        "msrp": null,
-        "sales_event_discount": null,
-        "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
-      },
-      "price": null,
-      "images": []
-    },
-    {
       "vin": "3GNKBCRS1MS535272",
       "condition": "used",
       "year": "2021",
@@ -4723,7 +4589,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "25081A",
-      "days_in_stock": 8,
+      "days_in_stock": 10,
       "date_first_on_lot": "2026-12-04",
       "pricing": {
         "msrp": null,
@@ -4754,7 +4620,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "Start Saving Vehicles Today!",
-      "days_in_stock": 15,
+      "days_in_stock": 17,
       "date_first_on_lot": "2026-11-27",
       "pricing": {
         "msrp": 81455,
@@ -4788,7 +4654,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "Start Saving Vehicles Today!",
-      "days_in_stock": 4,
+      "days_in_stock": 6,
       "date_first_on_lot": "2026-12-08",
       "pricing": {
         "msrp": 73970,
@@ -4802,37 +4668,6 @@
         }
       },
       "price": 74469,
-      "images": []
-    },
-    {
-      "vin": "2GNAXJEV5L6163336",
-      "condition": "used",
-      "year": "2020",
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "trim": "LT Front Wheel Drive SUV",
-      "title": "Pre-Owned 2020 Chevrolet Equinox LT Front Wheel Drive SUV",
-      "url": "https://www.fikeschevy.com/inventory/used-2020-chevrolet-equinox-lt-front-wheel-drive-suv-2gnaxjev5l6163336/",
-      "exterior_color": "NIGHTFALL GRAY METALLIC",
-      "interior_color": "MEDIUM ASH GRAY, PREMIUM CLOTH SEAT TRIM",
-      "drivetrain": "Front Wheel Drive",
-      "transmission": "Automatic",
-      "engine": "1.5L Turbo Gas Engine",
-      "mileage": 81877,
-      "fuel_type": null,
-      "body_style": "Sport Utility Vehicle",
-      "stock_number": "24899B",
-      "days_in_stock": 4,
-      "date_first_on_lot": "2026-12-08",
-      "pricing": {
-        "msrp": null,
-        "sales_event_discount": null,
-        "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
-      },
-      "price": null,
       "images": []
     },
     {
@@ -4853,7 +4688,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "25063",
-      "days_in_stock": 2,
+      "days_in_stock": 4,
       "date_first_on_lot": "2026-12-10",
       "pricing": {
         "msrp": null,
@@ -4925,7 +4760,7 @@
       "body_style": null,
       "stock_number": "Start Saving Vehicles Today!",
       "days_in_stock": 0,
-      "date_first_on_lot": "2026-12-12",
+      "date_first_on_lot": "2026-12-14",
       "pricing": {
         "msrp": 26915,
         "sales_event_discount": null,
@@ -4938,6 +4773,99 @@
         }
       },
       "price": 27414,
+      "images": []
+    },
+    {
+      "vin": "1GNSKPKD0NR329707",
+      "condition": "used",
+      "year": "2022",
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "trim": "Z71 Four Wheel Drive SUV",
+      "title": "Pre-Owned 2022 Chevrolet Tahoe Z71 Four Wheel Drive SUV",
+      "url": "https://www.fikeschevy.com/inventory/used-2022-chevrolet-tahoe-z71-four-wheel-drive-suv-1gnskpkd0nr329707/",
+      "exterior_color": "BLACK",
+      "interior_color": "JET BLACK, LEATHER-APPOINTED SEATING SURFACES 1ST AND 2ND ROW",
+      "drivetrain": "Four Wheel Drive",
+      "transmission": "Automatic",
+      "engine": "Engine: 5.3L, EcoTec3 V-8, DI, Dynamic Fuel Mgt, V V T",
+      "mileage": 83121,
+      "fuel_type": null,
+      "body_style": "Sport Utility Vehicle",
+      "stock_number": "25071A",
+      "days_in_stock": 3,
+      "date_first_on_lot": "2026-12-11",
+      "pricing": {
+        "msrp": null,
+        "sales_event_discount": null,
+        "net_price": null,
+        "net_price_with_dealer_fees": null,
+        "fikes_price": null,
+        "price_source": {}
+      },
+      "price": null,
+      "images": []
+    },
+    {
+      "vin": "2GNALCEK6H6231504",
+      "condition": "used",
+      "year": "2017",
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "trim": "LT Front Wheel Drive SUV",
+      "title": "Pre-Owned 2017 Chevrolet Equinox LT Front Wheel Drive SUV",
+      "url": "https://www.fikeschevy.com/inventory/used-2017-chevrolet-equinox-lt-front-wheel-drive-suv-2gnalcek6h6231504/",
+      "exterior_color": "SUMMIT WHITE",
+      "interior_color": "LIGHT TITANIUM/JET BLACK, PREMIUM CLOTH SEAT TRIM",
+      "drivetrain": "Front Wheel Drive",
+      "transmission": "Automatic",
+      "engine": "Engine, 2.4L DOHC 4 Cyl SIDI",
+      "mileage": 117589,
+      "fuel_type": null,
+      "body_style": "Sport Utility Vehicle",
+      "stock_number": "24899C",
+      "days_in_stock": 3,
+      "date_first_on_lot": "2026-12-11",
+      "pricing": {
+        "msrp": null,
+        "sales_event_discount": null,
+        "net_price": null,
+        "net_price_with_dealer_fees": null,
+        "fikes_price": null,
+        "price_source": {}
+      },
+      "price": null,
+      "images": []
+    },
+    {
+      "vin": "3GCUKREC8FG112438",
+      "condition": "used",
+      "year": "2015",
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "trim": "LT Four Wheel Drive Crew Cab",
+      "title": "Pre-Owned 2015 Chevrolet Silverado 1500 LT Four Wheel Drive Crew Cab",
+      "url": "https://www.fikeschevy.com/inventory/used-2015-chevrolet-silverado-1500-lt-four-wheel-drive-crew-cab-3gcukrec8fg112438/",
+      "exterior_color": "SUMMIT WHITE",
+      "interior_color": "JET BLACK, CLOTH SEAT TRIM",
+      "drivetrain": "Four Wheel Drive",
+      "transmission": "Automatic",
+      "engine": "Engine: 5.3L, V-8, SIDI, Active Fuel Mgt",
+      "mileage": 143053,
+      "fuel_type": null,
+      "body_style": "Crew Cab Pickup",
+      "stock_number": "24861C",
+      "days_in_stock": 3,
+      "date_first_on_lot": "2026-12-11",
+      "pricing": {
+        "msrp": null,
+        "sales_event_discount": null,
+        "net_price": null,
+        "net_price_with_dealer_fees": null,
+        "fikes_price": null,
+        "price_source": {}
+      },
+      "price": null,
       "images": []
     }
   ],

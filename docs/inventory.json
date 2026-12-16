@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:49:44.192Z",
+  "generated_at": "2026-12-16T14:43:55.112Z",
   "pixel_id": "911722818604064",
   "dealer_address": {
     "street": "771 Military St N",
@@ -8,22 +8,23 @@
     "zip": "35570",
     "country": "US"
   },
-  "total_vehicles": 76,
+  "total_vehicles": 77,
   "new_count": 28,
-  "used_count": 48,
-  "no_image_count": 11,
+  "used_count": 49,
+  "no_image_count": 12,
   "no_image_vins": [
     "3D7MX48CX6G233591",
     "KL79MPSP1TB352699",
     "KL79MVSL2TB354897",
     "YS3FD46Y371115885",
+    "1G1ZD5EU7BF166285",
     "3GNKBCRS1MS535272",
     "3GCUKDEM2VG124014",
     "1GNS5NKD8VR197677",
     "KL79MYSL0VB017052",
     "2GNALCEK6H6231504",
-    "1FMCU0G63LUA46765",
-    "5ZT2AVRB5MB930394"
+    "5ZT2AVRB5MB930394",
+    "1GKS1KE05CR264264"
   ],
   "no_days_in_stock_count": 0,
   "no_days_in_stock_vins": [],
@@ -46,7 +47,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24574B",
-      "days_in_stock": 267,
+      "days_in_stock": 268,
       "date_first_on_lot": "2026-03-23",
       "pricing": {
         "msrp": null,
@@ -115,7 +116,7 @@
       "fuel_type": null,
       "body_style": "Extended Cargo Van 170\" WB AWD",
       "stock_number": "24461",
-      "days_in_stock": 318,
+      "days_in_stock": 319,
       "date_first_on_lot": "2026-01-31",
       "pricing": {
         "msrp": null,
@@ -171,7 +172,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24513",
-      "days_in_stock": 301,
+      "days_in_stock": 302,
       "date_first_on_lot": "2026-02-17",
       "pricing": {
         "msrp": 68238,
@@ -234,7 +235,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24551",
-      "days_in_stock": 287,
+      "days_in_stock": 288,
       "date_first_on_lot": "2026-03-03",
       "pricing": {
         "msrp": 70730,
@@ -302,7 +303,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24638",
-      "days_in_stock": 244,
+      "days_in_stock": 245,
       "date_first_on_lot": "2026-04-15",
       "pricing": {
         "msrp": null,
@@ -369,7 +370,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24608A",
-      "days_in_stock": 231,
+      "days_in_stock": 232,
       "date_first_on_lot": "2026-04-28",
       "pricing": {
         "msrp": null,
@@ -437,7 +438,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24702",
-      "days_in_stock": 228,
+      "days_in_stock": 229,
       "date_first_on_lot": "2026-05-01",
       "pricing": {
         "msrp": 24925,
@@ -506,7 +507,7 @@
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
       "stock_number": "24710",
-      "days_in_stock": 202,
+      "days_in_stock": 203,
       "date_first_on_lot": "2026-05-27",
       "pricing": {
         "msrp": null,
@@ -584,7 +585,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24700",
-      "days_in_stock": 201,
+      "days_in_stock": 202,
       "date_first_on_lot": "2026-05-28",
       "pricing": {
         "msrp": null,
@@ -650,7 +651,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24726",
-      "days_in_stock": 199,
+      "days_in_stock": 200,
       "date_first_on_lot": "2026-05-30",
       "pricing": {
         "msrp": 26425,
@@ -718,7 +719,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24720",
-      "days_in_stock": 196,
+      "days_in_stock": 197,
       "date_first_on_lot": "2026-06-02",
       "pricing": {
         "msrp": null,
@@ -786,7 +787,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24717",
-      "days_in_stock": 186,
+      "days_in_stock": 187,
       "date_first_on_lot": "2026-06-12",
       "pricing": {
         "msrp": null,
@@ -855,7 +856,7 @@
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
       "stock_number": "24764",
-      "days_in_stock": 179,
+      "days_in_stock": 180,
       "date_first_on_lot": "2026-06-19",
       "pricing": {
         "msrp": null,
@@ -928,7 +929,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24763",
-      "days_in_stock": 179,
+      "days_in_stock": 180,
       "date_first_on_lot": "2026-06-19",
       "pricing": {
         "msrp": null,
@@ -993,7 +994,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24652",
-      "days_in_stock": 236,
+      "days_in_stock": 237,
       "date_first_on_lot": "2026-04-23",
       "pricing": {
         "msrp": null,
@@ -1058,7 +1059,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24819",
-      "days_in_stock": 175,
+      "days_in_stock": 176,
       "date_first_on_lot": "2026-06-23",
       "pricing": {
         "msrp": 72460,
@@ -1132,7 +1133,7 @@
       "fuel_type": null,
       "body_style": "Quad Cab 8' Box",
       "stock_number": "24553M",
-      "days_in_stock": 153,
+      "days_in_stock": 154,
       "date_first_on_lot": "2026-07-15",
       "pricing": {
         "msrp": null,
@@ -1165,7 +1166,7 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "24790",
-      "days_in_stock": 146,
+      "days_in_stock": 147,
       "date_first_on_lot": "2026-07-22",
       "pricing": {
         "msrp": null,
@@ -1231,7 +1232,7 @@
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
       "stock_number": "24839",
-      "days_in_stock": 145,
+      "days_in_stock": 146,
       "date_first_on_lot": "2026-07-23",
       "pricing": {
         "msrp": null,
@@ -1305,7 +1306,7 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "24827",
-      "days_in_stock": 144,
+      "days_in_stock": 145,
       "date_first_on_lot": "2026-07-24",
       "pricing": {
         "msrp": null,
@@ -1372,7 +1373,7 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "24830",
-      "days_in_stock": 129,
+      "days_in_stock": 130,
       "date_first_on_lot": "2026-08-08",
       "pricing": {
         "msrp": null,
@@ -1440,7 +1441,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24891",
-      "days_in_stock": 129,
+      "days_in_stock": 130,
       "date_first_on_lot": "2026-08-08",
       "pricing": {
         "msrp": 76220,
@@ -1516,7 +1517,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24806A",
-      "days_in_stock": 125,
+      "days_in_stock": 126,
       "date_first_on_lot": "2026-08-12",
       "pricing": {
         "msrp": null,
@@ -1579,7 +1580,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24878",
-      "days_in_stock": 123,
+      "days_in_stock": 124,
       "date_first_on_lot": "2026-08-14",
       "pricing": {
         "msrp": null,
@@ -1647,7 +1648,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24869",
-      "days_in_stock": 130,
+      "days_in_stock": 131,
       "date_first_on_lot": "2026-08-07",
       "pricing": {
         "msrp": null,
@@ -1712,7 +1713,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24895",
-      "days_in_stock": 111,
+      "days_in_stock": 112,
       "date_first_on_lot": "2026-08-26",
       "pricing": {
         "msrp": 44489,
@@ -1785,7 +1786,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24606",
-      "days_in_stock": 252,
+      "days_in_stock": 253,
       "date_first_on_lot": "2026-04-07",
       "pricing": {
         "msrp": null,
@@ -1851,7 +1852,7 @@
       "fuel_type": null,
       "body_style": "Hatchback",
       "stock_number": "24842",
-      "days_in_stock": 143,
+      "days_in_stock": 144,
       "date_first_on_lot": "2026-07-25",
       "pricing": {
         "msrp": null,
@@ -1919,7 +1920,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24688B",
-      "days_in_stock": 142,
+      "days_in_stock": 143,
       "date_first_on_lot": "2026-07-26",
       "pricing": {
         "msrp": null,
@@ -1985,7 +1986,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24919",
-      "days_in_stock": 102,
+      "days_in_stock": 103,
       "date_first_on_lot": "2026-09-04",
       "pricing": {
         "msrp": 54305,
@@ -2058,7 +2059,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24920",
-      "days_in_stock": 103,
+      "days_in_stock": 104,
       "date_first_on_lot": "2026-09-03",
       "pricing": {
         "msrp": 54305,
@@ -2130,7 +2131,7 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "24843",
-      "days_in_stock": 96,
+      "days_in_stock": 97,
       "date_first_on_lot": "2026-09-10",
       "pricing": {
         "msrp": null,
@@ -2195,7 +2196,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25001",
-      "days_in_stock": 62,
+      "days_in_stock": 63,
       "date_first_on_lot": "2026-10-14",
       "pricing": {
         "msrp": 24995,
@@ -2263,7 +2264,7 @@
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
       "stock_number": "24865",
-      "days_in_stock": 133,
+      "days_in_stock": 134,
       "date_first_on_lot": "2026-08-04",
       "pricing": {
         "msrp": null,
@@ -2332,7 +2333,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24965",
-      "days_in_stock": 77,
+      "days_in_stock": 78,
       "date_first_on_lot": "2026-09-29",
       "pricing": {
         "msrp": 26425,
@@ -2402,7 +2403,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25005",
-      "days_in_stock": 76,
+      "days_in_stock": 77,
       "date_first_on_lot": "2026-09-30",
       "pricing": {
         "msrp": 24925,
@@ -2470,7 +2471,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24964",
-      "days_in_stock": 76,
+      "days_in_stock": 77,
       "date_first_on_lot": "2026-09-30",
       "pricing": {
         "msrp": null,
@@ -2554,7 +2555,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24997",
-      "days_in_stock": 76,
+      "days_in_stock": 77,
       "date_first_on_lot": "2026-09-30",
       "pricing": {
         "msrp": 57435,
@@ -2624,7 +2625,7 @@
       "fuel_type": null,
       "body_style": "Passenger Van",
       "stock_number": "24915",
-      "days_in_stock": 74,
+      "days_in_stock": 75,
       "date_first_on_lot": "2026-10-02",
       "pricing": {
         "msrp": null,
@@ -2696,7 +2697,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24998",
-      "days_in_stock": 76,
+      "days_in_stock": 77,
       "date_first_on_lot": "2026-09-30",
       "pricing": {
         "msrp": 57435,
@@ -2766,7 +2767,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25004",
-      "days_in_stock": 74,
+      "days_in_stock": 75,
       "date_first_on_lot": "2026-10-02",
       "pricing": {
         "msrp": 47805,
@@ -2840,7 +2841,7 @@
       "fuel_type": null,
       "body_style": "2 Door Convertible",
       "stock_number": "24983",
-      "days_in_stock": 70,
+      "days_in_stock": 71,
       "date_first_on_lot": "2026-10-06",
       "pricing": {
         "msrp": null,
@@ -2900,7 +2901,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25038",
-      "days_in_stock": 62,
+      "days_in_stock": 63,
       "date_first_on_lot": "2026-10-14",
       "pricing": {
         "msrp": 52470,
@@ -2971,8 +2972,8 @@
       "mileage": 71557,
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
-      "stock_number": "24553A",
-      "days_in_stock": 64,
+      "stock_number": "24996",
+      "days_in_stock": 65,
       "date_first_on_lot": "2026-10-12",
       "pricing": {
         "msrp": null,
@@ -3048,7 +3049,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "24752A",
-      "days_in_stock": 51,
+      "days_in_stock": 52,
       "date_first_on_lot": "2026-10-25",
       "pricing": {
         "msrp": null,
@@ -3120,20 +3121,20 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24953",
-      "days_in_stock": 78,
+      "days_in_stock": 79,
       "date_first_on_lot": "2026-09-28",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": 16194,
-        "fikes_price": 15795,
+        "fikes_price": 13895,
         "price_source": {
           "fikesPrice": "dom",
           "netWithFees": "dom"
         }
       },
-      "price": 15795,
+      "price": 13895,
       "images": [
         "https://vini.gm.com/realimages/LRBFX3SX8KD059163/a5055db.jpeg",
         "https://vini.gm.com/realimages/LRBFX3SX8KD059163/ebc838d.jpeg",
@@ -3175,83 +3176,6 @@
       ]
     },
     {
-      "vin": "1GNSCGKL0PR283870",
-      "condition": "used",
-      "year": "2023",
-      "make": "Chevrolet",
-      "model": "Suburban",
-      "trim": "High Country Rear Wheel Drive SUV",
-      "title": "Pre-Owned 2023 Chevrolet Suburban High Country Rear Wheel Drive SUV",
-      "url": "https://www.fikeschevy.com/inventory/used-2023-chevrolet-suburban-high-country-rear-wheel-drive-suv-1gnscgkl0pr283870/",
-      "exterior_color": "RADIANT RED TINTCOAT",
-      "interior_color": "JET BLACK/MOCHA, PERFORATED LEATHER SEATING SURFACES 1ST AND 2ND ROW",
-      "drivetrain": "Rear Wheel Drive",
-      "transmission": "Automatic",
-      "engine": "6.2L V8 engine",
-      "mileage": 100583,
-      "fuel_type": null,
-      "body_style": "Sport Utility Vehicle",
-      "stock_number": "24921A",
-      "days_in_stock": 76,
-      "date_first_on_lot": "2026-09-30",
-      "pricing": {
-        "msrp": null,
-        "sales_event_discount": null,
-        "net_price": null,
-        "net_price_with_dealer_fees": 43194,
-        "fikes_price": 42995,
-        "price_source": {
-          "fikesPrice": "dom",
-          "netWithFees": "dom"
-        }
-      },
-      "price": 42995,
-      "images": [
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/48bf947.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/49d3148.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/2a456ae.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/9156900.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/041d2ac.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/302b02b.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/13cddc1.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/ca1c31d.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/51752af.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/ee5eca2.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/cc8e61d.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/9be5b39.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/6a132c2.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/76248e9.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/f407fc2.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/ea69d32.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/ecf5661.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/cc38b07.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/fbffa25.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/a7017ce.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/8f0e908.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/87e3a9f.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/f6ba89b.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/c5265c7.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/278ee55.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/525abf9.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/d11801f.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/3b47543.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/6de3589.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/986f2f1.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/e1cd8a2.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/0334bb2.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/1359104.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/087bb3a.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/89508c3.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/2ca9ddb.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/66e2eb1.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/aa54a31.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/cdca37d.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/edeb551.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/877ed06.jpeg",
-        "https://vini.gm.com/realimages/1GNSCGKL0PR283870/c6dd612.jpeg"
-      ]
-    },
-    {
       "vin": "1C6RREFG7NN316513",
       "condition": "used",
       "year": "2022",
@@ -3269,7 +3193,7 @@
       "fuel_type": null,
       "body_style": "Crew Cab",
       "stock_number": "24914",
-      "days_in_stock": 49,
+      "days_in_stock": 50,
       "date_first_on_lot": "2026-10-27",
       "pricing": {
         "msrp": null,
@@ -3338,7 +3262,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "25021",
-      "days_in_stock": 49,
+      "days_in_stock": 50,
       "date_first_on_lot": "2026-10-27",
       "pricing": {
         "msrp": null,
@@ -3409,7 +3333,7 @@
       "fuel_type": null,
       "body_style": "3 Door HB",
       "stock_number": "24995A",
-      "days_in_stock": 49,
+      "days_in_stock": 50,
       "date_first_on_lot": "2026-10-27",
       "pricing": {
         "msrp": null,
@@ -3461,7 +3385,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25034",
-      "days_in_stock": 52,
+      "days_in_stock": 53,
       "date_first_on_lot": "2026-10-24",
       "pricing": {
         "msrp": 66995,
@@ -3530,7 +3454,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25036",
-      "days_in_stock": 73,
+      "days_in_stock": 74,
       "date_first_on_lot": "2026-10-03",
       "pricing": {
         "msrp": 36005,
@@ -3598,7 +3522,7 @@
       "fuel_type": null,
       "body_style": "quattro Sport Utility",
       "stock_number": "24923A",
-      "days_in_stock": 42,
+      "days_in_stock": 43,
       "date_first_on_lot": "2026-11-03",
       "pricing": {
         "msrp": null,
@@ -3669,7 +3593,7 @@
       "fuel_type": null,
       "body_style": "Crew Cab Pickup",
       "stock_number": "24576A",
-      "days_in_stock": 165,
+      "days_in_stock": 166,
       "date_first_on_lot": "2026-07-03",
       "pricing": {
         "msrp": null,
@@ -3739,7 +3663,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25042",
-      "days_in_stock": 96,
+      "days_in_stock": 97,
       "date_first_on_lot": "2026-09-10",
       "pricing": {
         "msrp": 35529,
@@ -3816,7 +3740,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25075",
-      "days_in_stock": 45,
+      "days_in_stock": 46,
       "date_first_on_lot": "2026-10-31",
       "pricing": {
         "msrp": 63265,
@@ -3887,7 +3811,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25074",
-      "days_in_stock": 35,
+      "days_in_stock": 36,
       "date_first_on_lot": "2026-11-10",
       "pricing": {
         "msrp": 59515,
@@ -3962,7 +3886,7 @@
       "body_style": null,
       "stock_number": "Start Saving Vehicles Today!",
       "days_in_stock": 0,
-      "date_first_on_lot": "2026-12-15",
+      "date_first_on_lot": "2026-12-16",
       "pricing": {
         "msrp": 29575,
         "sales_event_discount": null,
@@ -3996,7 +3920,7 @@
       "body_style": null,
       "stock_number": "Start Saving Vehicles Today!",
       "days_in_stock": 0,
-      "date_first_on_lot": "2026-12-15",
+      "date_first_on_lot": "2026-12-16",
       "pricing": {
         "msrp": 31625,
         "sales_event_discount": null,
@@ -4029,7 +3953,7 @@
       "fuel_type": null,
       "body_style": "2 Door Roadster",
       "stock_number": "25029",
-      "days_in_stock": 27,
+      "days_in_stock": 28,
       "date_first_on_lot": "2026-11-18",
       "pricing": {
         "msrp": null,
@@ -4089,7 +4013,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25073",
-      "days_in_stock": 32,
+      "days_in_stock": 33,
       "date_first_on_lot": "2026-11-13",
       "pricing": {
         "msrp": 36780,
@@ -4158,7 +4082,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "25072",
-      "days_in_stock": 31,
+      "days_in_stock": 32,
       "date_first_on_lot": "2026-11-14",
       "pricing": {
         "msrp": 47470,
@@ -4231,7 +4155,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24872B",
-      "days_in_stock": 25,
+      "days_in_stock": 26,
       "date_first_on_lot": "2026-11-20",
       "pricing": {
         "msrp": null,
@@ -4305,7 +4229,7 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "25058A",
-      "days_in_stock": 20,
+      "days_in_stock": 21,
       "date_first_on_lot": "2026-11-25",
       "pricing": {
         "msrp": null,
@@ -4377,7 +4301,7 @@
       "fuel_type": null,
       "body_style": "Sedan",
       "stock_number": "24987B",
-      "days_in_stock": 54,
+      "days_in_stock": 55,
       "date_first_on_lot": "2026-10-22",
       "pricing": {
         "msrp": null,
@@ -4449,7 +4373,7 @@
       "fuel_type": null,
       "body_style": "4 Door Sedan",
       "stock_number": "25061",
-      "days_in_stock": 16,
+      "days_in_stock": 17,
       "date_first_on_lot": "2026-11-29",
       "pricing": {
         "msrp": null,
@@ -4482,7 +4406,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "25043",
-      "days_in_stock": 40,
+      "days_in_stock": 41,
       "date_first_on_lot": "2026-11-05",
       "pricing": {
         "msrp": null,
@@ -4555,7 +4479,7 @@
       "fuel_type": null,
       "body_style": "Crew Cab 5.7' Bed",
       "stock_number": "25002A",
-      "days_in_stock": 39,
+      "days_in_stock": 40,
       "date_first_on_lot": "2026-11-06",
       "pricing": {
         "msrp": null,
@@ -4610,6 +4534,40 @@
       ]
     },
     {
+      "vin": "1G1ZD5EU7BF166285",
+      "condition": "used",
+      "year": "2011",
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "trim": "LT w/2LT Front Wheel Drive Sedan",
+      "title": "Pre-Owned 2011 Chevrolet Malibu LT w/2LT Front Wheel Drive Sedan",
+      "url": "https://www.fikeschevy.com/inventory/used-2011-chevrolet-malibu-lt-w2lt-front-wheel-drive-sedan-1g1zd5eu7bf166285/",
+      "exterior_color": "Summit White",
+      "interior_color": "TITANIUM, ULTRALUX SEAT TRIM",
+      "drivetrain": "Front Wheel Drive",
+      "transmission": "Automatic",
+      "engine": "Engine Ecotec 2.4L I4, DOHC--E85 Compatible",
+      "mileage": 199124,
+      "fuel_type": null,
+      "body_style": "4 Door Sedan",
+      "stock_number": "24894A",
+      "days_in_stock": 12,
+      "date_first_on_lot": "2026-12-04",
+      "pricing": {
+        "msrp": null,
+        "sales_event_discount": null,
+        "net_price": null,
+        "net_price_with_dealer_fees": 4194,
+        "fikes_price": 3995,
+        "price_source": {
+          "fikesPrice": "dom",
+          "netWithFees": "dom"
+        }
+      },
+      "price": 3995,
+      "images": []
+    },
+    {
       "vin": "3GNKBCRS1MS535272",
       "condition": "used",
       "year": "2021",
@@ -4627,7 +4585,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "25081A",
-      "days_in_stock": 11,
+      "days_in_stock": 12,
       "date_first_on_lot": "2026-12-04",
       "pricing": {
         "msrp": null,
@@ -4658,7 +4616,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "Start Saving Vehicles Today!",
-      "days_in_stock": 18,
+      "days_in_stock": 19,
       "date_first_on_lot": "2026-11-27",
       "pricing": {
         "msrp": 81455,
@@ -4692,7 +4650,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "Start Saving Vehicles Today!",
-      "days_in_stock": 7,
+      "days_in_stock": 8,
       "date_first_on_lot": "2026-12-08",
       "pricing": {
         "msrp": 73970,
@@ -4726,7 +4684,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "25063",
-      "days_in_stock": 5,
+      "days_in_stock": 6,
       "date_first_on_lot": "2026-12-10",
       "pricing": {
         "msrp": null,
@@ -4798,7 +4756,7 @@
       "body_style": null,
       "stock_number": "Start Saving Vehicles Today!",
       "days_in_stock": 0,
-      "date_first_on_lot": "2026-12-15",
+      "date_first_on_lot": "2026-12-16",
       "pricing": {
         "msrp": 26915,
         "sales_event_discount": null,
@@ -4831,7 +4789,7 @@
       "fuel_type": null,
       "body_style": "Sport Utility Vehicle",
       "stock_number": "24899C",
-      "days_in_stock": 4,
+      "days_in_stock": 5,
       "date_first_on_lot": "2026-12-11",
       "pricing": {
         "msrp": null,
@@ -4854,16 +4812,16 @@
       "title": "Pre-Owned 2020 Ford Escape SE FWD SUV",
       "url": "https://www.fikeschevy.com/inventory/used-2020-ford-escape-se-fwd-suv-1fmcu0g63lua46765/",
       "exterior_color": "Not Specified",
-      "interior_color": "8-Way Driver Seat",
+      "interior_color": "Beige",
       "drivetrain": "FWD",
-      "transmission": null,
+      "transmission": "Automatic",
       "engine": "1.5L L3",
       "mileage": 129434,
       "fuel_type": null,
       "body_style": "Sport Utility",
       "stock_number": "24833A",
       "days_in_stock": 1,
-      "date_first_on_lot": "2026-12-14",
+      "date_first_on_lot": "2026-12-15",
       "pricing": {
         "msrp": null,
         "sales_event_discount": null,
@@ -4875,7 +4833,45 @@
         }
       },
       "price": 10194,
-      "images": []
+      "images": [
+        "https://vehicle-images.carscommerce.inc/6614-110005974/1FMCU0G63LUA46765/thumbnails/large/748c5fe60845d078d9070e6bccede504.webp",
+        "https://vehicle-images.carscommerce.inc/6614-110005974/1FMCU0G63LUA46765/748c5fe60845d078d9070e6bccede504.webp",
+        "https://vehicle-images.carscommerce.inc/caa2-110005974/1FMCU0G63LUA46765/81cd4bb6c8c3d380164c69a4d1c5ea2a.webp",
+        "https://vehicle-images.carscommerce.inc/8782-110005974/1FMCU0G63LUA46765/82071c54666fd6d55c124594df559a42.webp",
+        "https://vehicle-images.carscommerce.inc/dfaa-110005974/1FMCU0G63LUA46765/ec710ea08b0f309a37b550ceb1299896.webp",
+        "https://vehicle-images.carscommerce.inc/7f6b-110005974/1FMCU0G63LUA46765/a6e73fa0c0fa41d4f0f0b2326f58d141.webp",
+        "https://vehicle-images.carscommerce.inc/4f0f-110005974/1FMCU0G63LUA46765/eb329fb420e9f4cff8816551375aef42.webp",
+        "https://vehicle-images.carscommerce.inc/61e5-110005974/1FMCU0G63LUA46765/411fecd02d12a16266ac3357eabbd2de.webp",
+        "https://vehicle-images.carscommerce.inc/96d7-110005974/1FMCU0G63LUA46765/535fcee3ad747ca79b2d4a16772bf069.webp",
+        "https://vehicle-images.carscommerce.inc/de7e-110005974/1FMCU0G63LUA46765/7dc88f63bd994913d997a233a7a6ad43.webp",
+        "https://vehicle-images.carscommerce.inc/78f1-110005974/1FMCU0G63LUA46765/560fc974437949f850a4f6259a80488f.webp",
+        "https://vehicle-images.carscommerce.inc/d26e-110005974/1FMCU0G63LUA46765/7649d32f07e1fde3623910ad94107e66.webp",
+        "https://vehicle-images.carscommerce.inc/1abc-110005974/1FMCU0G63LUA46765/a43187bbf0d5b32c56ec6db3d186ce68.webp",
+        "https://vehicle-images.carscommerce.inc/96a8-110005974/1FMCU0G63LUA46765/21422471ea31d02f6f046c81e067167d.webp",
+        "https://vehicle-images.carscommerce.inc/4cdf-110005974/1FMCU0G63LUA46765/35efa6d691d2ae14cc89fa7ed4993c5e.webp",
+        "https://vehicle-images.carscommerce.inc/bd34-110005974/1FMCU0G63LUA46765/f16a6f5336e858d091ea0daca6ad44e6.webp",
+        "https://vehicle-images.carscommerce.inc/535a-110005974/1FMCU0G63LUA46765/24356685a5b1fc9e08a41094f9e3a099.webp",
+        "https://vehicle-images.carscommerce.inc/e2ae-110005974/1FMCU0G63LUA46765/6dd304df8b2ccadbee17906699431af0.webp",
+        "https://vehicle-images.carscommerce.inc/4aaf-110005974/1FMCU0G63LUA46765/870a1735a6de60f9c92884dd96ac9adb.webp",
+        "https://vehicle-images.carscommerce.inc/c6ae-110005974/1FMCU0G63LUA46765/af71dca7ee1bc0a890f9c2086d1b2bcc.webp",
+        "https://vehicle-images.carscommerce.inc/62fd-110005974/1FMCU0G63LUA46765/36ffd791ab3dd9af914a32eb157b0baf.webp",
+        "https://vehicle-images.carscommerce.inc/c98a-110005974/1FMCU0G63LUA46765/ca4fea78b0d4858126c9ba42035efb10.webp",
+        "https://vehicle-images.carscommerce.inc/5f86-110005974/1FMCU0G63LUA46765/329efa756ec7682affd1aa2b7b7c7435.webp",
+        "https://vehicle-images.carscommerce.inc/9758-110005974/1FMCU0G63LUA46765/9579ea837a35d0da96f41a6bc03a4bcf.webp",
+        "https://vehicle-images.carscommerce.inc/4b57-110005974/1FMCU0G63LUA46765/4458ad0720e00a7e12c7258a1c2b49db.webp",
+        "https://vehicle-images.carscommerce.inc/5dfb-110005974/1FMCU0G63LUA46765/316997c57c6b73cccc5f68769be39405.webp",
+        "https://vehicle-images.carscommerce.inc/f6f7-110005974/1FMCU0G63LUA46765/0e6991c5f3f72f7afe737bcc65287a08.webp",
+        "https://vehicle-images.carscommerce.inc/5652-110005974/1FMCU0G63LUA46765/3626e109470da4d7922de238e0bf46a0.webp",
+        "https://vehicle-images.carscommerce.inc/da85-110005974/1FMCU0G63LUA46765/566b2e5c07edd3a3b9990457f5ebe611.webp",
+        "https://vehicle-images.carscommerce.inc/7a67-110005974/1FMCU0G63LUA46765/29b59a3876ed6b9c8d3d85e794d33fab.webp",
+        "https://vehicle-images.carscommerce.inc/d94a-110005974/1FMCU0G63LUA46765/5c59827cf0b1930d74fa5663ae164fb1.webp",
+        "https://vehicle-images.carscommerce.inc/f07f-110005974/1FMCU0G63LUA46765/d687eee21cd9e2cadac3bdc8b54fa34e.webp",
+        "https://vehicle-images.carscommerce.inc/bb84-110005974/1FMCU0G63LUA46765/a1661346165b800f71c96c5e94a44705.webp",
+        "https://vehicle-images.carscommerce.inc/2f04-110005974/1FMCU0G63LUA46765/840b79e13a4f35b429702625fa6af303.webp",
+        "https://vehicle-images.carscommerce.inc/af90-110005974/1FMCU0G63LUA46765/1a0388f5754f8d2437af2f6230594c35.webp",
+        "https://vehicle-images.carscommerce.inc/92bb-110005974/1FMCU0G63LUA46765/53c6b9f98f6cd80bdb116b436c84726a.webp",
+        "https://vehicle-images.carscommerce.inc/3539-110005974/1FMCU0G63LUA46765/fecdb3eaf60e755b00dc68b3f226308a.webp"
+      ]
     },
     {
       "vin": "5ZT2AVRB5MB930394",
@@ -4895,7 +4891,7 @@
       "fuel_type": null,
       "body_style": null,
       "stock_number": "23238A",
-      "days_in_stock": 1,
+      "days_in_stock": 2,
       "date_first_on_lot": "2026-12-14",
       "pricing": {
         "msrp": null,
@@ -4908,6 +4904,37 @@
         }
       },
       "price": 15194,
+      "images": []
+    },
+    {
+      "vin": "1GKS1KE05CR264264",
+      "condition": "used",
+      "year": "2012",
+      "make": "GMC",
+      "model": "Yukon",
+      "trim": "XL SLT Rear Wheel Drive SUV",
+      "title": "Pre-Owned 2012 GMC Yukon XL SLT Rear Wheel Drive SUV",
+      "url": "https://www.fikeschevy.com/inventory/used-2012-gmc-yukon-xl-slt-rear-wheel-drive-suv-1gks1ke05cr264264/",
+      "exterior_color": "SUMMIT WHITE",
+      "interior_color": "LIGHT TAN, ULTRASOFT LEATHER-APPOINTED SEAT TRIM",
+      "drivetrain": "Rear Wheel Drive",
+      "transmission": "Automatic",
+      "engine": "Engine: 5.3L, V-8, Flex Fuel, SFI, V-8",
+      "mileage": 183165,
+      "fuel_type": null,
+      "body_style": "Sport Utility",
+      "stock_number": "24872C",
+      "days_in_stock": 1,
+      "date_first_on_lot": "2026-12-15",
+      "pricing": {
+        "msrp": null,
+        "sales_event_discount": null,
+        "net_price": null,
+        "net_price_with_dealer_fees": null,
+        "fikes_price": null,
+        "price_source": {}
+      },
+      "price": null,
       "images": []
     }
   ],

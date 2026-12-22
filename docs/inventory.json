@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:19:59.835Z",
+  "generated_at": "2026-12-22T16:23:20.840Z",
   "pixel_id": "911722818604064",
   "dealer_address": {
     "street": "771 Military St N",
@@ -113,14 +113,15 @@
         "msrp": 68238,
         "sales_event_discount": 6000,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 61737,
+        "fikes_price": 61737,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 61737,
       "images": [
         "https://vini.gm.com/realimages/1GB4KSEY5TF225039/24e0b76.jpeg",
         "https://vini.gm.com/realimages/1GB4KSEY5TF225039/7f4cc3e.jpeg",
@@ -175,14 +176,15 @@
         "msrp": 70730,
         "sales_event_discount": 5000,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 65229,
+        "fikes_price": 65229,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 65229,
       "images": [
         "https://vini.gm.com/realimages/2GC4KMEY4T1175281/f4c78c1.jpeg",
         "https://vini.gm.com/realimages/2GC4KMEY4T1175281/3837ba7.jpeg",
@@ -242,11 +244,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 16194,
+        "fikes_price": 15995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 15995,
       "images": [
         "https://vini.gm.com/realimages/3GNAXFEV5NS120942/ce16582.jpeg",
         "https://vini.gm.com/realimages/3GNAXFEV5NS120942/e45ae1b.jpeg",
@@ -306,11 +310,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 18194,
+        "fikes_price": 17995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 17995,
       "images": [
         "https://vini.gm.com/realimages/3GNAXHEV8NS207455/9b613c1.jpeg",
         "https://vini.gm.com/realimages/3GNAXHEV8NS207455/93a691e.jpeg",
@@ -371,14 +377,15 @@
         "msrp": 24925,
         "sales_event_discount": 675,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 24749,
+        "fikes_price": 24749,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 24749,
       "images": [
         "https://vini.gm.com/realimages/KL77LFEP9TC168346/01682b1.jpeg",
         "https://vini.gm.com/realimages/KL77LFEP9TC168346/487efff.jpeg",
@@ -439,11 +446,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 60194,
+        "fikes_price": 59995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 59995,
       "images": [
         "https://vini.gm.com/realimages/1GTUUGEL2TZ157210/0021793.jpeg",
         "https://vini.gm.com/realimages/1GTUUGEL2TZ157210/a7ea1c5.jpeg",
@@ -580,14 +589,15 @@
         "msrp": 26425,
         "sales_event_discount": 650,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 25524,
+        "fikes_price": 25524,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 25524,
       "images": [
         "https://vini.gm.com/realimages/KL77LHEP1TC203313/7b3b1d0.jpeg",
         "https://vini.gm.com/realimages/KL77LHEP1TC203313/26a7392.jpeg",
@@ -647,11 +657,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 28094,
+        "fikes_price": 27895,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 27895,
       "images": [
         "https://vini.gm.com/realimages/1GNEVGKW8PJ266749/6ddd05f.jpeg",
         "https://vini.gm.com/realimages/1GNEVGKW8PJ266749/2ebea68.jpeg",
@@ -781,11 +793,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 44194,
+        "fikes_price": 43995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 43995,
       "images": [
         "https://vini.gm.com/realimages/3GCUDFEL3RG306887/87a2e4c.jpeg",
         "https://vini.gm.com/realimages/3GCUDFEL3RG306887/602ca42.jpeg",
@@ -851,11 +865,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 14194,
+        "fikes_price": 13995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 13995,
       "images": [
         "https://vini.gm.com/realimages/KL4CJASB2KB707939/35ba635.jpeg",
         "https://vini.gm.com/realimages/KL4CJASB2KB707939/b7595da.jpeg",
@@ -913,14 +929,15 @@
         "msrp": 72460,
         "sales_event_discount": 6000,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 63709,
+        "fikes_price": 63709,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 63709,
       "images": [
         "https://vini.gm.com/realimages/1GCUKEEL2TZ421150/981e335.jpeg",
         "https://vini.gm.com/realimages/1GCUKEEL2TZ421150/3bf58d5.jpeg",
@@ -1019,11 +1036,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 37694,
+        "fikes_price": 37495,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 37495,
       "images": [
         "https://vini.gm.com/realimages/2GCUDGED9P1109758/5f0ce38.jpeg",
         "https://vini.gm.com/realimages/2GCUDGED9P1109758/e101e4a.jpeg",
@@ -1225,11 +1244,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 23894,
+        "fikes_price": 23695,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 23695,
       "images": [
         "https://vini.gm.com/realimages/3GNAXNEG6RL134859/2126ad2.jpeg",
         "https://vini.gm.com/realimages/3GNAXNEG6RL134859/cd6cf3b.jpeg",
@@ -1290,11 +1311,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 21094,
+        "fikes_price": 20895,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 20895,
       "images": [
         "https://vini.gm.com/realimages/KL79MPS27RB175945/11d78c5.jpeg",
         "https://vini.gm.com/realimages/KL79MPS27RB175945/8c869ce.jpeg",
@@ -1352,14 +1375,15 @@
         "msrp": 44489,
         "sales_event_discount": 2700,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 42288,
+        "fikes_price": 42288,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 42288,
       "images": [
         "https://vini.gm.com/realimages/1GNERGKSXVJ134218/fff6ffd.jpeg",
         "https://vini.gm.com/realimages/1GNERGKSXVJ134218/3958c80.jpeg",
@@ -1424,11 +1448,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 18894,
+        "fikes_price": 17995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 17995,
       "images": [
         "https://vini.gm.com/realimages/2GNAX5EV1N6116248/fcb9f2c.jpeg",
         "https://vini.gm.com/realimages/2GNAX5EV1N6116248/37bfde0.jpeg",
@@ -1487,11 +1513,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 11194,
+        "fikes_price": 10995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 10995,
       "images": [
         "https://vini.gm.com/realimages/1G1RB6S58HU157253/f945e66.jpeg",
         "https://vini.gm.com/realimages/1G1RB6S58HU157253/7a99370.jpeg",
@@ -1618,14 +1646,15 @@
         "msrp": 54305,
         "sales_event_discount": 4500,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 46554,
+        "fikes_price": 46554,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 46554,
       "images": [
         "https://vini.gm.com/realimages/1GCPKWEKXTZ496401/9cd275c.jpeg",
         "https://vini.gm.com/realimages/1GCPKWEKXTZ496401/918c3b2.jpeg",
@@ -1754,14 +1783,15 @@
         "msrp": 24995,
         "sales_event_discount": 600,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 24144,
+        "fikes_price": 24144,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 24144,
       "images": [
         "https://vini.gm.com/realimages/KL77LHEP0TC287978/bf799d4.jpeg",
         "https://vini.gm.com/realimages/KL77LHEP0TC287978/bcc9278.jpeg",
@@ -1821,11 +1851,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 16894,
+        "fikes_price": 16695,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 16695,
       "images": [
         "https://vini.gm.com/realimages/1GCGSBEN1L1132546/23ffbb2.jpeg",
         "https://vini.gm.com/realimages/1GCGSBEN1L1132546/851e94a.jpeg",
@@ -1887,14 +1919,15 @@
         "msrp": 26425,
         "sales_event_discount": 600,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 25574,
+        "fikes_price": 25574,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 25574,
       "images": [
         "https://vini.gm.com/realimages/KL77LHEP8TC288067/9fb7519.jpeg",
         "https://vini.gm.com/realimages/KL77LHEP8TC288067/6387cb1.jpeg",
@@ -1956,14 +1989,15 @@
         "msrp": 24925,
         "sales_event_discount": 600,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 24824,
+        "fikes_price": 24824,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 24824,
       "images": [
         "https://vini.gm.com/realimages/KL77LFEP3TC288594/e07e1dd.jpeg",
         "https://vini.gm.com/realimages/KL77LFEP3TC288594/d0474a5.jpeg",
@@ -2023,11 +2057,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 43194,
+        "fikes_price": 42995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 42995,
       "images": [
         "https://vini.gm.com/realimages/1GKS1DKL7MR266416/ebe60b7.jpeg",
         "https://vini.gm.com/realimages/1GKS1DKL7MR266416/5eca96f.jpeg",
@@ -2104,14 +2140,15 @@
         "msrp": 57435,
         "sales_event_discount": 4500,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 53434,
+        "fikes_price": 53434,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 53434,
       "images": [
         "https://vini.gm.com/realimages/1GC4KME7XTF411707/ee82a04.jpeg",
         "https://vini.gm.com/realimages/1GC4KME7XTF411707/7ac7a18.jpeg",
@@ -2245,14 +2282,15 @@
         "msrp": 57435,
         "sales_event_discount": 4500,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 53434,
+        "fikes_price": 53434,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 53434,
       "images": [
         "https://vini.gm.com/realimages/1GC4KME7XTF411691/ab361ba.jpeg",
         "https://vini.gm.com/realimages/1GC4KME7XTF411691/60fbd86.jpeg",
@@ -2314,14 +2352,15 @@
         "msrp": 47805,
         "sales_event_discount": 2700,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 45604,
+        "fikes_price": 45604,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 45604,
       "images": [
         "https://vini.gm.com/realimages/1GNERGKS8VJ166908/9e5764b.jpeg",
         "https://vini.gm.com/realimages/1GNERGKS8VJ166908/a96d55a.jpeg",
@@ -2387,11 +2426,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 16194,
+        "fikes_price": 15995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 15995,
       "images": [
         "https://vini.gm.com/realimages/1G1YY32G8X5117421/ae1d573.jpeg",
         "https://vini.gm.com/realimages/1G1YY32G8X5117421/b00c8ad.jpeg",
@@ -2444,14 +2485,15 @@
         "msrp": 52470,
         "sales_event_discount": 2000,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 49969,
+        "fikes_price": 49969,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 49969,
       "images": [
         "https://vini.gm.com/realimages/1GCPTDEK7T1341434/c130931.jpeg",
         "https://vini.gm.com/realimages/1GCPTDEK7T1341434/69173b9.jpeg",
@@ -2515,11 +2557,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 40194,
+        "fikes_price": 39995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 39995,
       "images": [
         "https://vini.gm.com/realimages/3GCUDHEL4NG601499/e47e9e4.jpeg",
         "https://vini.gm.com/realimages/3GCUDHEL4NG601499/675b7ff.jpeg",
@@ -2660,11 +2704,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 16194,
+        "fikes_price": 15795,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 15795,
       "images": [
         "https://vini.gm.com/realimages/LRBFX3SX8KD059163/a5055db.jpeg",
         "https://vini.gm.com/realimages/LRBFX3SX8KD059163/ebc838d.jpeg",
@@ -2729,11 +2775,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 43194,
+        "fikes_price": 42995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 42995,
       "images": [
         "https://vini.gm.com/realimages/1GNSCGKL0PR283870/48bf947.jpeg",
         "https://vini.gm.com/realimages/1GNSCGKL0PR283870/49d3148.jpeg",
@@ -2943,13 +2991,14 @@
         "msrp": 66995,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 67494,
+        "fikes_price": 67494,
         "price_source": {
-          "msrp": "dom"
+          "msrp": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 67494,
       "images": [
         "https://vini.gm.com/realimages/1GC4KNE74TF435314/7b6f501.jpeg",
         "https://vini.gm.com/realimages/1GC4KNE74TF435314/37eebf4.jpeg",
@@ -3011,14 +3060,15 @@
         "msrp": 36005,
         "sales_event_discount": 2000,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 33504,
+        "fikes_price": 33504,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 33504,
       "images": [
         "https://vini.gm.com/realimages/1GCPSBEK3T1336769/c521ae1.jpeg",
         "https://vini.gm.com/realimages/1GCPSBEK3T1336769/79bf633.jpeg",
@@ -3149,14 +3199,15 @@
         "msrp": 35529,
         "sales_event_discount": 2000,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 34028,
+        "fikes_price": 34028,
         "price_source": {
           "msrp": "dom",
-          "salesEvent": "dom"
+          "salesEvent": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 34028,
       "images": [
         "https://vini.gm.com/realimages/3GNARHEG0VL212591/047a9b5.jpeg",
         "https://vini.gm.com/realimages/3GNARHEG0VL212591/3ea6abe.jpeg",
@@ -3225,13 +3276,14 @@
         "msrp": 63265,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 57764,
+        "fikes_price": 57764,
         "price_source": {
-          "msrp": "dom"
+          "msrp": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 57764,
       "images": [
         "https://vini.gm.com/realimages/2GCUKDED8T1253106/1c6f2fb.jpeg",
         "https://vini.gm.com/realimages/2GCUKDED8T1253106/c049967.jpeg",
@@ -3295,13 +3347,14 @@
         "msrp": 59515,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 60014,
+        "fikes_price": 60014,
         "price_source": {
-          "msrp": "dom"
+          "msrp": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 60014,
       "images": [
         "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/0c733f6.jpeg",
         "https://vini.gm.com/realimages/1GNEVJKS6VJ198863/3ceae8d.jpeg",
@@ -3368,13 +3421,14 @@
         "msrp": 29575,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 30074,
+        "fikes_price": 30074,
         "price_source": {
-          "msrp": "dom"
+          "msrp": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 30074,
       "images": []
     },
     {
@@ -3401,13 +3455,14 @@
         "msrp": 31625,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 32124,
+        "fikes_price": 32124,
         "price_source": {
-          "msrp": "dom"
+          "msrp": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 32124,
       "images": []
     },
     {
@@ -3494,13 +3549,14 @@
         "msrp": 36780,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 37279,
+        "fikes_price": 37279,
         "price_source": {
-          "msrp": "dom"
+          "msrp": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 37279,
       "images": [
         "https://vini.gm.com/realimages/1GCPSBEE1V1120321/72f6f00.jpeg",
         "https://vini.gm.com/realimages/1GCPSBEE1V1120321/9c499d4.jpeg",
@@ -3562,13 +3618,14 @@
         "msrp": 47470,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 47969,
+        "fikes_price": 47969,
         "price_source": {
-          "msrp": "dom"
+          "msrp": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 47969,
       "images": [
         "https://vini.gm.com/realimages/1GNERGKS3VJ203296/8270b0e.jpeg",
         "https://vini.gm.com/realimages/1GNERGKS3VJ203296/a49dc17.jpeg",
@@ -3739,11 +3796,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 19694,
+        "fikes_price": 19495,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 19495,
       "images": [
         "https://vini.gm.com/realimages/3GNKBBRA6MS516234/98315c4.jpeg",
         "https://vini.gm.com/realimages/3GNKBBRA6MS516234/c1c1594.jpeg",
@@ -3809,11 +3868,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 4194,
+        "fikes_price": 3995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 3995,
       "images": [
         "https://vini.gm.com/realimages/1G1ZD5EU7BF166285/e79d0fa.jpeg",
         "https://vini.gm.com/realimages/1G1ZD5EU7BF166285/54cef5f.jpeg",
@@ -3871,11 +3932,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 17194,
+        "fikes_price": 16995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 16995,
       "images": []
     },
     {
@@ -3902,13 +3965,14 @@
         "msrp": 81455,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 80704,
+        "fikes_price": 80704,
         "price_source": {
-          "msrp": "dom"
+          "msrp": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 80704,
       "images": []
     },
     {
@@ -3935,13 +3999,14 @@
         "msrp": 73970,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 74469,
+        "fikes_price": 74469,
         "price_source": {
-          "msrp": "dom"
+          "msrp": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 74469,
       "images": []
     },
     {
@@ -4039,13 +4104,14 @@
         "msrp": 26915,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 27414,
+        "fikes_price": 27414,
         "price_source": {
-          "msrp": "dom"
+          "msrp": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 27414,
       "images": []
     },
     {
@@ -4072,11 +4138,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 9194,
+        "fikes_price": 8995,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 8995,
       "images": []
     },
     {
@@ -4207,13 +4275,14 @@
         "msrp": 34885,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "net_price_with_dealer_fees": 35384,
+        "fikes_price": 35384,
         "price_source": {
-          "msrp": "dom"
+          "msrp": "dom",
+          "netWithFees": "dom-stack"
         }
       },
-      "price": null,
+      "price": 35384,
       "images": []
     },
     {
@@ -4473,11 +4542,13 @@
         "msrp": null,
         "sales_event_discount": null,
         "net_price": null,
-        "net_price_with_dealer_fees": null,
-        "fikes_price": null,
-        "price_source": {}
+        "net_price_with_dealer_fees": 22194,
+        "fikes_price": 22194,
+        "price_source": {
+          "netWithFees": "dom-stack"
+        }
       },
-      "price": null,
+      "price": 22194,
       "images": []
     },
     {

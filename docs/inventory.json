@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:23:20.840Z",
+  "generated_at": "2026-12-22T16:32:04.839Z",
   "pixel_id": "911722818604064",
   "dealer_address": {
     "street": "771 Military St N",
@@ -4310,10 +4310,10 @@
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "fikes_price": 77995,
         "price_source": {}
       },
-      "price": null,
+      "price": 77995,
       "images": []
     },
     {
@@ -4341,10 +4341,10 @@
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "fikes_price": 77995,
         "price_source": {}
       },
-      "price": null,
+      "price": 77995,
       "images": []
     },
     {
@@ -4372,10 +4372,10 @@
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "fikes_price": 77995,
         "price_source": {}
       },
-      "price": null,
+      "price": 77995,
       "images": []
     },
     {
@@ -4576,10 +4576,10 @@
         "sales_event_discount": null,
         "net_price": null,
         "net_price_with_dealer_fees": null,
-        "fikes_price": null,
+        "fikes_price": 77995,
         "price_source": {}
       },
-      "price": null,
+      "price": 77995,
       "images": []
     }
   ],

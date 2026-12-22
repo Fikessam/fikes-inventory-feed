@@ -2,150 +2,13 @@
 <!-- Fikes Vehicles — Meta Commerce Manager automotive inventory feed -->
 <!-- Pixel ID 911722818604064 is associated with this catalog via Commerce -->
 <!-- Manager > Settings > Event Sources, not via this feed file. -->
-<!-- 18 vehicle(s) excluded from this feed for having -->
+<!-- 16 vehicle(s) excluded from this feed for having -->
 <!-- 0 real images (see inventory.json no_image_vins for the list). -->
 <!-- 0 vehicle(s) included below as availability=NOT_AVAILABLE -->
 <!-- (dropped out of the live scrape within the last 0 runs; -->
 <!-- see docs/sold-tracking.json). -->
 <listings>
   <title>Fikes Vehicles</title>
-  <listing>
-    <vehicle_id>3GNAXMEV7NS200005</vehicle_id>
-    <description>74,868 miles, Summit White exterior, Jet Black, Perforated leather-appointed seat trim interior, Automatic, 1.5L Turbo 4-cylinder engine</description>
-    <url>https://www.fikeschevy.com/inventory/used-2022-chevrolet-equinox-rs-front-wheel-drive-suv-3gnaxmev7ns200005/</url>
-    <title>2022 Chevrolet Equinox</title>
-    <body_style>SUV</body_style>
-    <price></price>
-    <address format="simple">
-      <component name="addr1">771 Military St N</component>
-      <component name="city">Hamilton</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35570</component>
-      <component name="country">US</component>
-    </address>
-    <make>Chevrolet</make>
-    <model>Equinox</model>
-    <year>2022</year>
-    <vin>3GNAXMEV7NS200005</vin>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>74868</value>
-    </mileage>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>FWD</drivetrain>
-    <exterior_color>Summit White</exterior_color>
-    <interior_color>Jet Black, Perforated leather-appointed seat trim</interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <date_first_on_lot>2026-03-23</date_first_on_lot>
-    <custom_number_0>273</custom_number_0>
-    <custom_label_0>74,868 mi</custom_label_0>
-    <internal_label>current</internal_label>
-    <internal_label>used</internal_label>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/8fb210b.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/f96581f.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/316f1f4.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/e995301.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/a0fe346.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/9525896.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/71b410f.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/e6f158b.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/ed7575e.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/eaa8749.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/d90db4a.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/fb1179a.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/4a64429.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/e0bb9c8.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/7721e35.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/82e415d.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/c258d62.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/00f2670.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/cafe0de.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/704398b.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/1e09765.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/e6bf069.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/81ba70e.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/509120e.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/c8530c8.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/2cc22d1.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/b125a26.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/e52bfa0.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/db293ea.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/cf48bfd.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/1944e74.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/e9a011f.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/bebf2af.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/3GNAXMEV7NS200005/a466f6c.jpeg</url>
-    </image>
-  </listing>
   <listing>
     <vehicle_id>W1W8ND6Y4ST198001</vehicle_id>
     <description>260 miles, Gray exterior, Black interior, Automatic, 2.0L L4 DIESEL</description>
@@ -176,7 +39,7 @@
     <interior_color>Black</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-01-31</date_first_on_lot>
-    <custom_number_0>324</custom_number_0>
+    <custom_number_0>325</custom_number_0>
     <custom_label_0>260 mi</custom_label_0>
     <custom_label_2>$78,194</custom_label_2>
     <internal_label>current</internal_label>
@@ -278,7 +141,7 @@
     <interior_color>Jet Black, Vinyl seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-02-17</date_first_on_lot>
-    <custom_number_0>307</custom_number_0>
+    <custom_number_0>308</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -394,7 +257,7 @@
     <interior_color>Jet Black, Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-03-03</date_first_on_lot>
-    <custom_number_0>293</custom_number_0>
+    <custom_number_0>294</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -525,7 +388,7 @@
     <interior_color>Medium Ash Gray, Premium Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-04-15</date_first_on_lot>
-    <custom_number_0>250</custom_number_0>
+    <custom_number_0>251</custom_number_0>
     <custom_label_0>65,991 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -656,7 +519,7 @@
     <interior_color>Medium Ash Gray, Premium Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-04-28</date_first_on_lot>
-    <custom_number_0>237</custom_number_0>
+    <custom_number_0>238</custom_number_0>
     <custom_label_0>49,284 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -790,7 +653,7 @@
     <interior_color>Jet Black/Gray with Blue accents, Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-05-01</date_first_on_lot>
-    <custom_number_0>234</custom_number_0>
+    <custom_number_0>235</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -924,7 +787,7 @@
     <interior_color>Atmosphere/Brownstone, Forge perforated leather seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-05-27</date_first_on_lot>
-    <custom_number_0>208</custom_number_0>
+    <custom_number_0>209</custom_number_0>
     <custom_label_0>13,708 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -1088,7 +951,7 @@
     <interior_color>Front Bucket Seats -inc: 8-way power driver seat w/2-way power lumbar support and 4-way manual passenger seat</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-05-28</date_first_on_lot>
-    <custom_number_0>207</custom_number_0>
+    <custom_number_0>208</custom_number_0>
     <custom_label_0>30,121 mi</custom_label_0>
     <custom_label_2>$20,694</custom_label_2>
     <internal_label>current</internal_label>
@@ -1220,7 +1083,7 @@
     <interior_color>Jet Black with Yellow accents, Cloth/Evotex seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-05-30</date_first_on_lot>
-    <custom_number_0>205</custom_number_0>
+    <custom_number_0>206</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -1351,7 +1214,7 @@
     <interior_color>Jet Black, Premium cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-06-02</date_first_on_lot>
-    <custom_number_0>202</custom_number_0>
+    <custom_number_0>203</custom_number_0>
     <custom_label_0>26,052 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -1485,7 +1348,7 @@
     <interior_color>Black</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-06-12</date_first_on_lot>
-    <custom_number_0>192</custom_number_0>
+    <custom_number_0>193</custom_number_0>
     <custom_label_0>54,805 mi</custom_label_0>
     <custom_label_2>$15,794</custom_label_2>
     <internal_label>current</internal_label>
@@ -1627,7 +1490,7 @@
     <interior_color>Jet Black, Leather-appointed front outboard seating positions</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-06-19</date_first_on_lot>
-    <custom_number_0>185</custom_number_0>
+    <custom_number_0>186</custom_number_0>
     <custom_label_0>40,428 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -1776,7 +1639,7 @@
     <interior_color>EBONY, CLOTH WITH LEATHERETTE SEAT TRIM</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-04-23</date_first_on_lot>
-    <custom_number_0>242</custom_number_0>
+    <custom_number_0>243</custom_number_0>
     <custom_label_0>50,708 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -1901,7 +1764,7 @@
     <interior_color>Jet Black, Leather-appointed front outboard seating positions</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-06-23</date_first_on_lot>
-    <custom_number_0>181</custom_number_0>
+    <custom_number_0>182</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -2050,7 +1913,7 @@
     <interior_color>Jet Black, Perforated leather-appointed front outboard seating positions</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-07-23</date_first_on_lot>
-    <custom_number_0>151</custom_number_0>
+    <custom_number_0>152</custom_number_0>
     <custom_label_0>53,252 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -2202,7 +2065,7 @@
     <interior_color>Charcoal</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-07-24</date_first_on_lot>
-    <custom_number_0>150</custom_number_0>
+    <custom_number_0>151</custom_number_0>
     <custom_label_0>14,782 mi</custom_label_0>
     <custom_label_2>$19,994</custom_label_2>
     <internal_label>current</internal_label>
@@ -2338,7 +2201,7 @@
     <interior_color>Black</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-08-08</date_first_on_lot>
-    <custom_number_0>135</custom_number_0>
+    <custom_number_0>136</custom_number_0>
     <custom_label_0>62,788 mi</custom_label_0>
     <custom_label_2>$19,994</custom_label_2>
     <internal_label>current</internal_label>
@@ -2477,7 +2340,7 @@
     <interior_color>Jet Black, Perforated leather-appointed seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-08-14</date_first_on_lot>
-    <custom_number_0>129</custom_number_0>
+    <custom_number_0>130</custom_number_0>
     <custom_label_0>28,459 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -2611,7 +2474,7 @@
     <interior_color>Jet Black, Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-08-07</date_first_on_lot>
-    <custom_number_0>136</custom_number_0>
+    <custom_number_0>137</custom_number_0>
     <custom_label_0>26,798 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -2736,7 +2599,7 @@
     <interior_color>LT Jet Black, Premium cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-08-26</date_first_on_lot>
-    <custom_number_0>117</custom_number_0>
+    <custom_number_0>118</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -2882,7 +2745,7 @@
     <interior_color>MEDIUM ASH GRAY, PREMIUM CLOTH SEAT TRIM</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-04-07</date_first_on_lot>
-    <custom_number_0>258</custom_number_0>
+    <custom_number_0>259</custom_number_0>
     <custom_label_0>60,170 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -3010,7 +2873,7 @@
     <interior_color>JET BLACK/JET BLACK, LEATHER-APPOINTED SEAT TRIM</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-07-25</date_first_on_lot>
-    <custom_number_0>149</custom_number_0>
+    <custom_number_0>150</custom_number_0>
     <custom_label_0>109,397 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -3144,7 +3007,7 @@
     <interior_color>Black</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-07-26</date_first_on_lot>
-    <custom_number_0>148</custom_number_0>
+    <custom_number_0>149</custom_number_0>
     <custom_label_0>215,828 mi</custom_label_0>
     <custom_label_2>$7,694</custom_label_2>
     <internal_label>current</internal_label>
@@ -3278,7 +3141,7 @@
     <interior_color>Jet Black, Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-09-03</date_first_on_lot>
-    <custom_number_0>109</custom_number_0>
+    <custom_number_0>110</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -3421,7 +3284,7 @@
     <interior_color>Black</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-09-10</date_first_on_lot>
-    <custom_number_0>102</custom_number_0>
+    <custom_number_0>103</custom_number_0>
     <custom_label_0>38,936 mi</custom_label_0>
     <custom_label_2>$18,194</custom_label_2>
     <internal_label>current</internal_label>
@@ -3551,7 +3414,7 @@
     <interior_color>Jet Black with Blue accents, Cloth/Evotex seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-14</date_first_on_lot>
-    <custom_number_0>68</custom_number_0>
+    <custom_number_0>69</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -3682,7 +3545,7 @@
     <interior_color>JET BLACK/DARK ASH, VINYL SEAT TRIM</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-08-04</date_first_on_lot>
-    <custom_number_0>139</custom_number_0>
+    <custom_number_0>140</custom_number_0>
     <custom_label_0>129,011 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -3819,7 +3682,7 @@
     <interior_color>Jet Black with Yellow accents, Cloth/Evotex seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-09-29</date_first_on_lot>
-    <custom_number_0>83</custom_number_0>
+    <custom_number_0>84</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -3956,7 +3819,7 @@
     <interior_color>Jet Black/Gray with Blue accents, Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-09-30</date_first_on_lot>
-    <custom_number_0>82</custom_number_0>
+    <custom_number_0>83</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -4087,7 +3950,7 @@
     <interior_color>JET BLACK, PERFORATED LEATHER SEATING SURFACES</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-09-30</date_first_on_lot>
-    <custom_number_0>82</custom_number_0>
+    <custom_number_0>83</custom_number_0>
     <custom_label_0>80,702 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -4269,7 +4132,7 @@
     <interior_color>Jet Black, Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-09-30</date_first_on_lot>
-    <custom_number_0>82</custom_number_0>
+    <custom_number_0>83</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -4406,7 +4269,7 @@
     <interior_color>Black</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-02</date_first_on_lot>
-    <custom_number_0>80</custom_number_0>
+    <custom_number_0>81</custom_number_0>
     <custom_label_0>17,242 mi</custom_label_0>
     <custom_label_2>$30,194</custom_label_2>
     <internal_label>current</internal_label>
@@ -4556,7 +4419,7 @@
     <interior_color>Jet Black, Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-09-30</date_first_on_lot>
-    <custom_number_0>82</custom_number_0>
+    <custom_number_0>83</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -4693,7 +4556,7 @@
     <interior_color>LT Jet Black, Evotex seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-02</date_first_on_lot>
-    <custom_number_0>80</custom_number_0>
+    <custom_number_0>81</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -4842,7 +4705,7 @@
     <interior_color>LEATHER SEAT TRIM</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-06</date_first_on_lot>
-    <custom_number_0>76</custom_number_0>
+    <custom_number_0>77</custom_number_0>
     <custom_label_0>67,065 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -4952,7 +4815,7 @@
     <interior_color>Jet Black/Adrenaline Red, Perforated leather-appointed front seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-14</date_first_on_lot>
-    <custom_number_0>68</custom_number_0>
+    <custom_number_0>69</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -5095,7 +4958,7 @@
     <interior_color>JET BLACK/GRAYSTONE, PERFORATED LEATHER SEATING SURFACES</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-12</date_first_on_lot>
-    <custom_number_0>70</custom_number_0>
+    <custom_number_0>71</custom_number_0>
     <custom_label_0>71,557 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -5253,7 +5116,7 @@
     <interior_color>Gray</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-25</date_first_on_lot>
-    <custom_number_0>57</custom_number_0>
+    <custom_number_0>58</custom_number_0>
     <custom_label_0>55,215 mi</custom_label_0>
     <custom_label_2>$39,194</custom_label_2>
     <internal_label>current</internal_label>
@@ -5403,7 +5266,7 @@
     <interior_color>DARK GALVANIZED, PERFORATED LEATHER-APPOINTED SEAT TRIM</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-09-28</date_first_on_lot>
-    <custom_number_0>84</custom_number_0>
+    <custom_number_0>85</custom_number_0>
     <custom_label_0>100,809 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -5549,7 +5412,7 @@
     <interior_color>JET BLACK/MOCHA, PERFORATED LEATHER SEATING SURFACES 1ST AND 2ND ROW</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-09-30</date_first_on_lot>
-    <custom_number_0>82</custom_number_0>
+    <custom_number_0>83</custom_number_0>
     <custom_label_0>100,583 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -5710,7 +5573,7 @@
     <interior_color>Black</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-27</date_first_on_lot>
-    <custom_number_0>55</custom_number_0>
+    <custom_number_0>56</custom_number_0>
     <custom_label_0>78,533 mi</custom_label_0>
     <custom_label_2>$25,794</custom_label_2>
     <internal_label>current</internal_label>
@@ -5851,7 +5714,7 @@
     <interior_color>Gray</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-27</date_first_on_lot>
-    <custom_number_0>55</custom_number_0>
+    <custom_number_0>56</custom_number_0>
     <custom_label_0>67,174 mi</custom_label_0>
     <custom_label_2>$18,594</custom_label_2>
     <internal_label>current</internal_label>
@@ -5970,98 +5833,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>KMHCM3AC1BU191463</vehicle_id>
-    <description>187,274 miles, Black exterior, Manual, 1.6L DOHC MPI CVVT 16-valve I4 engine</description>
-    <url>https://www.fikeschevy.com/inventory/used-2011-hyundai-accent-3dr-hb-man-gl-fwd-hatchback-2-dr-kmhcm3ac1bu191463/</url>
-    <title>2011 Hyundai Accent</title>
-    <body_style>SUV</body_style>
-    <price>2194 USD</price>
-    <address format="simple">
-      <component name="addr1">771 Military St N</component>
-      <component name="city">Hamilton</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35570</component>
-      <component name="country">US</component>
-    </address>
-    <make>Hyundai</make>
-    <model>Accent</model>
-    <year>2011</year>
-    <vin>KMHCM3AC1BU191463</vin>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>187274</value>
-    </mileage>
-    <transmission>MANUAL</transmission>
-    <drivetrain>FWD</drivetrain>
-    <exterior_color>Black</exterior_color>
-    <interior_color></interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <date_first_on_lot>2026-10-27</date_first_on_lot>
-    <custom_number_0>55</custom_number_0>
-    <custom_label_0>187,274 mi</custom_label_0>
-    <custom_label_2>$2,194</custom_label_2>
-    <internal_label>current</internal_label>
-    <internal_label>under-20k</internal_label>
-    <internal_label>under-15k</internal_label>
-    <internal_label>used</internal_label>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/bf48-110005974/KMHCM3AC1BU191463/thumbnails/large/e1d82dc8eaf62f06f91412ec302d36b5.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/bf48-110005974/KMHCM3AC1BU191463/e1d82dc8eaf62f06f91412ec302d36b5.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/2f50-110005974/KMHCM3AC1BU191463/98d127b32111b6d1e95c2c282f10dcbc.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/49b9-110005974/KMHCM3AC1BU191463/e129d2201d0cf99ab06098905a74210e.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/b53b-110005974/KMHCM3AC1BU191463/409441746bdfa5d29810c8462413ffe6.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/7528-110005974/KMHCM3AC1BU191463/6305bff02f8d292713af43db0f663cf3.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/6142-110005974/KMHCM3AC1BU191463/6200c4d74dcc91cecd453be0c1ae8cfc.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/e2c1-110005974/KMHCM3AC1BU191463/b93b7e48683abb96884ffea74705a0ec.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/84a5-110005974/KMHCM3AC1BU191463/a38370ea67831109cfc0a158d64e1b82.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/f162-110005974/KMHCM3AC1BU191463/ddd447a4c066ac118c0121cb06a94d1a.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/cf21-110005974/KMHCM3AC1BU191463/4b835f293a0a52e69d7fc08464b5f2ca.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/f675-110005974/KMHCM3AC1BU191463/c4b16b99df6d0ea8913adfe31e3a735f.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/d636-110005974/KMHCM3AC1BU191463/02500132432915eb674a960b4301ee76.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/65ff-110005974/KMHCM3AC1BU191463/146baae2ad1311b3b41da19b8c20228a.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/9142-110005974/KMHCM3AC1BU191463/3ad98b3cb2dd53bbbca24a4c5e82acf4.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/4b83-110005974/KMHCM3AC1BU191463/c54090b66138a2d697ccdac9f99e3a15.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/8523-110005974/KMHCM3AC1BU191463/6d07c3130d4c38900ae48ec98b0880e2.webp</url>
-    </image>
-    <image>
-      <url>https://vehicle-images.carscommerce.inc/dcb9-110005974/KMHCM3AC1BU191463/59e2ff33c2b00a09f3fc8b91f3a5ff31.webp</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>1GC4KNE74TF435314</vehicle_id>
     <description>Cypress Gray exterior, Gideon/Very Dark Atmosphere, Cloth seat trim interior, Automatic, 6.6L V8 Gas engine</description>
     <url>https://www.fikeschevy.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kne74tf435314/</url>
@@ -6091,7 +5862,7 @@
     <interior_color>Gideon/Very Dark Atmosphere, Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-24</date_first_on_lot>
-    <custom_number_0>58</custom_number_0>
+    <custom_number_0>59</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -6228,7 +5999,7 @@
     <interior_color>Jet Black, Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-03</date_first_on_lot>
-    <custom_number_0>79</custom_number_0>
+    <custom_number_0>80</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -6359,7 +6130,7 @@
     <interior_color>Black</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-11-03</date_first_on_lot>
-    <custom_number_0>48</custom_number_0>
+    <custom_number_0>49</custom_number_0>
     <custom_label_0>105,580 mi</custom_label_0>
     <custom_label_2>$14,194</custom_label_2>
     <internal_label>current</internal_label>
@@ -6479,146 +6250,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>1GT12REY5KF252263</vehicle_id>
-    <description>189,723 miles, ONYX BLACK exterior, JET BLACK, LEATHER-APPOINTED FRONT SEAT TRIM interior, Automatic, Engine: 6.6L V8 DuraMax Diesel, Turbo</description>
-    <url>https://www.fikeschevy.com/inventory/used-2019-gmc-sierra-2500-hd-slt-four-wheel-drive-crew-cab-1gt12rey5kf252263/</url>
-    <title>2019 GMC Sierra 2500</title>
-    <body_style>PICKUP</body_style>
-    <price></price>
-    <address format="simple">
-      <component name="addr1">771 Military St N</component>
-      <component name="city">Hamilton</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35570</component>
-      <component name="country">US</component>
-    </address>
-    <make>GMC</make>
-    <model>Sierra 2500</model>
-    <year>2019</year>
-    <vin>1GT12REY5KF252263</vin>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>189723</value>
-    </mileage>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>4X4</drivetrain>
-    <exterior_color>ONYX BLACK</exterior_color>
-    <interior_color>JET BLACK, LEATHER-APPOINTED FRONT SEAT TRIM</interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <date_first_on_lot>2026-07-03</date_first_on_lot>
-    <custom_number_0>171</custom_number_0>
-    <custom_label_0>189,723 mi</custom_label_0>
-    <internal_label>current</internal_label>
-    <internal_label>used</internal_label>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/3f1461b.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/c174820.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/c025186.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/1514119.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/fdaaf9a.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/16869db.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/f9969d3.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/31d1d15.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/0b816f2.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/7806fcb.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/611496e.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/3c24845.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/6308a38.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/77927d8.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/d6bb975.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/8fac75e.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/971169f.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/638f6d7.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/963e600.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/4d82e0a.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/f32d96e.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/083d616.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/6d8b6bc.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/6659725.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/5e6e7dd.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/d3d1b06.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/e60e11f.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/83f0b42.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/f27e234.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/67557d2.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/464603f.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/2d8936c.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/f742fe0.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/cae09f5.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1GT12REY5KF252263/9a49372.jpeg</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>3GNARHEG0VL212591</vehicle_id>
     <description>Mosaic Black Metallic exterior, Black, Evotex seat trim interior, Automatic, 1.5L Turbo 4-cylinder engine</description>
     <url>https://www.fikeschevy.com/inventory/new-2027-chevrolet-equinox-lt-front-wheel-drive-suv-3gnarheg0vl212591/</url>
@@ -6648,7 +6279,7 @@
     <interior_color>Black, Evotex seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-09-10</date_first_on_lot>
-    <custom_number_0>102</custom_number_0>
+    <custom_number_0>103</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -6806,7 +6437,7 @@
     <interior_color>Gideon/Very Dark Atmosphere, Leather-appointed front outboard seating positions</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-31</date_first_on_lot>
-    <custom_number_0>51</custom_number_0>
+    <custom_number_0>52</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -6949,7 +6580,7 @@
     <interior_color>Z71 Jet Black with Oregon (Natural Tan), Evotex seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-11-10</date_first_on_lot>
-    <custom_number_0>41</custom_number_0>
+    <custom_number_0>42</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -7101,7 +6732,7 @@
     <interior_color>Black</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-11-18</date_first_on_lot>
-    <custom_number_0>33</custom_number_0>
+    <custom_number_0>34</custom_number_0>
     <custom_label_0>133,933 mi</custom_label_0>
     <custom_label_2>$9,694</custom_label_2>
     <internal_label>current</internal_label>
@@ -7217,7 +6848,7 @@
     <interior_color>Jet Black, Cloth seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-11-13</date_first_on_lot>
-    <custom_number_0>38</custom_number_0>
+    <custom_number_0>39</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -7354,7 +6985,7 @@
     <interior_color>LT Jet Black, Evotex seat trim</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-11-14</date_first_on_lot>
-    <custom_number_0>37</custom_number_0>
+    <custom_number_0>38</custom_number_0>
     <custom_label_0>New</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>new</internal_label>
@@ -7474,152 +7105,6 @@
     </image>
   </listing>
   <listing>
-    <vehicle_id>1G6DJ5RKXP0106274</vehicle_id>
-    <description>28,986 miles, CRYSTAL WHITE TRICOAT exterior, JET BLACK WITH JET BLACK ACCENTS, INTELUXE SEATS interior, Automatic, 2.0L Turbo 4-cylinder engine</description>
-    <url>https://www.fikeschevy.com/inventory/used-2023-cadillac-ct4-luxury-rear-wheel-drive-sedan-1g6dj5rkxp0106274/</url>
-    <title>2023 Cadillac CT4</title>
-    <body_style>SEDAN</body_style>
-    <price></price>
-    <address format="simple">
-      <component name="addr1">771 Military St N</component>
-      <component name="city">Hamilton</component>
-      <component name="region">AL</component>
-      <component name="postal_code">35570</component>
-      <component name="country">US</component>
-    </address>
-    <make>Cadillac</make>
-    <model>CT4</model>
-    <year>2023</year>
-    <vin>1G6DJ5RKXP0106274</vin>
-    <availability>AVAILABLE</availability>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <mileage>
-      <unit>MI</unit>
-      <value>28986</value>
-    </mileage>
-    <transmission>AUTOMATIC</transmission>
-    <drivetrain>RWD</drivetrain>
-    <exterior_color>CRYSTAL WHITE TRICOAT</exterior_color>
-    <interior_color>JET BLACK WITH JET BLACK ACCENTS, INTELUXE SEATS</interior_color>
-    <vehicle_type>car_truck</vehicle_type>
-    <date_first_on_lot>2026-11-25</date_first_on_lot>
-    <custom_number_0>26</custom_number_0>
-    <custom_label_0>28,986 mi</custom_label_0>
-    <internal_label>current</internal_label>
-    <internal_label>used</internal_label>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/d9faf01.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/c50932d.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/6191a54.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/6cdb92c.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/8c87e58.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/12adc8e.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/cdc739f.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/d5ffea3.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/71632e7.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/1fcbce9.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/6c95b13.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/56d6cbb.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/5b8445c.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/7cb25cb.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/200e1de.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/5cad5a4.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/243db5c.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/040bd05.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/43a1ef6.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/21186ca.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/5a9de81.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/2ea2d8c.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/56f8ab4.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/9564fa6.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/53d63c8.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/cbc32c7.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/794485c.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/2eb23f4.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/2561ce7.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/409fd81.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/9de0a6c.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/5ce9da0.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/88e34d4.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/b7bb59b.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/d4b568a.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/4915361.jpeg</url>
-    </image>
-    <image>
-      <url>https://vini.gm.com/realimages/1G6DJ5RKXP0106274/3240754.jpeg</url>
-    </image>
-  </listing>
-  <listing>
     <vehicle_id>58ABZ1B19KU047229</vehicle_id>
     <description>110,039 miles, Red exterior, Beige interior, Automatic, 3.5L V6 DOHC 24V Dual VVT-i</description>
     <url>https://www.fikeschevy.com/inventory/used-2019-lexus-es-es-350-fwd-fwd-sedan-4-dr-58abz1b19ku047229/</url>
@@ -7649,7 +7134,7 @@
     <interior_color>Beige</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-10-22</date_first_on_lot>
-    <custom_number_0>60</custom_number_0>
+    <custom_number_0>61</custom_number_0>
     <custom_label_0>110,039 mi</custom_label_0>
     <custom_label_2>$22,694</custom_label_2>
     <internal_label>current</internal_label>
@@ -7799,7 +7284,7 @@
     <interior_color>JET BLACK, PREMIUM CLOTH SEAT TRIM</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-11-05</date_first_on_lot>
-    <custom_number_0>46</custom_number_0>
+    <custom_number_0>47</custom_number_0>
     <custom_label_0>52,963 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -7948,7 +7433,7 @@
     <interior_color>TITANIUM, ULTRALUX SEAT TRIM</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-12-04</date_first_on_lot>
-    <custom_number_0>17</custom_number_0>
+    <custom_number_0>18</custom_number_0>
     <custom_label_0>199,124 mi</custom_label_0>
     <internal_label>current</internal_label>
     <internal_label>used</internal_label>
@@ -8073,7 +7558,7 @@
     <interior_color>Cream</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-12-10</date_first_on_lot>
-    <custom_number_0>11</custom_number_0>
+    <custom_number_0>12</custom_number_0>
     <custom_label_0>65,266 mi</custom_label_0>
     <custom_label_2>$25,994</custom_label_2>
     <internal_label>current</internal_label>
@@ -8221,7 +7706,7 @@
     <interior_color>Beige</interior_color>
     <vehicle_type>car_truck</vehicle_type>
     <date_first_on_lot>2026-12-15</date_first_on_lot>
-    <custom_number_0>6</custom_number_0>
+    <custom_number_0>7</custom_number_0>
     <custom_label_0>129,434 mi</custom_label_0>
     <custom_label_2>$11,094</custom_label_2>
     <internal_label>current</internal_label>
@@ -8339,6 +7824,297 @@
     </image>
     <image>
       <url>https://vehicle-images.carscommerce.inc/3539-110005974/1FMCU0G63LUA46765/fecdb3eaf60e755b00dc68b3f226308a.webp</url>
+    </image>
+  </listing>
+  <listing>
+    <vehicle_id>JTMCY7AJ7G4038754</vehicle_id>
+    <description>143,047 miles, Black exterior, Black interior, Automatic, 5.7L V8 DOHC 32V</description>
+    <url>https://www.fikeschevy.com/inventory/used-2016-toyota-land-cruiser-4wd-4wd-suv-jtmcy7aj7g4038754/</url>
+    <title>2016 Toyota Land</title>
+    <body_style>SUV</body_style>
+    <price>44194 USD</price>
+    <address format="simple">
+      <component name="addr1">771 Military St N</component>
+      <component name="city">Hamilton</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35570</component>
+      <component name="country">US</component>
+    </address>
+    <make>Toyota</make>
+    <model>Land</model>
+    <year>2016</year>
+    <vin>JTMCY7AJ7G4038754</vin>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <mileage>
+      <unit>MI</unit>
+      <value>143047</value>
+    </mileage>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>4X4</drivetrain>
+    <exterior_color>Black</exterior_color>
+    <interior_color>Black</interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <date_first_on_lot>2026-12-19</date_first_on_lot>
+    <custom_number_0>3</custom_number_0>
+    <custom_label_0>143,047 mi</custom_label_0>
+    <custom_label_2>$44,194</custom_label_2>
+    <internal_label>current</internal_label>
+    <internal_label>just-arrived</internal_label>
+    <internal_label>used</internal_label>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/17d2-110005974/JTMCY7AJ7G4038754/thumbnails/large/4cb77e84e8cb1f45ac60b82efa6bacd5.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/17d2-110005974/JTMCY7AJ7G4038754/4cb77e84e8cb1f45ac60b82efa6bacd5.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/611d-110005974/JTMCY7AJ7G4038754/c4e6d592e58ef7bf0b32480302f0d974.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/8de3-110005974/JTMCY7AJ7G4038754/214398dc92c2fe0132fd4d0c6d15ac7c.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/f312-110005974/JTMCY7AJ7G4038754/787c70557bd39c6c8d91ba2f909fa3c7.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/dd07-110005974/JTMCY7AJ7G4038754/9604e6e1c7063ac62e97997402f9e176.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/6e68-110005974/JTMCY7AJ7G4038754/35f2d9ccc0c29fc52e9569d1fd4d0b6a.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/6b05-110005974/JTMCY7AJ7G4038754/090fb63a3d9a4c920fd59ef5666fb4a4.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/208d-110005974/JTMCY7AJ7G4038754/043201b8aae7557759ead33f6574bf33.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/c651-110005974/JTMCY7AJ7G4038754/f4e485650dca6416f1e12dbb2a3e286d.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/b6a0-110005974/JTMCY7AJ7G4038754/1e9fe93b16ac95e59769efabee63136f.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/8d30-110005974/JTMCY7AJ7G4038754/902ccae756385d243482d7ef8049cf65.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/28d6-110005974/JTMCY7AJ7G4038754/eaac23fb10ea7fc3d1a7b1ba4be7a41f.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/d2f7-110005974/JTMCY7AJ7G4038754/3855105d7c4f932088d19db3a8127d42.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/8628-110005974/JTMCY7AJ7G4038754/01544eaf2aab573c057c16a8e397a151.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/3160-110005974/JTMCY7AJ7G4038754/aea28da6795ab607433dad0930e48255.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/8ebf-110005974/JTMCY7AJ7G4038754/3bb2830b6b6c954454c7265d161e3e76.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/b12e-110005974/JTMCY7AJ7G4038754/f2fa50db02686bef3503a5e4e2fc98e8.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/6004-110005974/JTMCY7AJ7G4038754/ebe7bf7555b3a71f8b434a7fc14b3d5b.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/ebee-110005974/JTMCY7AJ7G4038754/f499b4b0254458b0c12b2c52d4feff6f.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/e530-110005974/JTMCY7AJ7G4038754/3c81b704871fea7027de5caeaa3794b2.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/6a76-110005974/JTMCY7AJ7G4038754/76306459fd625568f90a967cade06848.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/758f-110005974/JTMCY7AJ7G4038754/1e4b671430a07c12ed6ade005e4e9efc.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/53f0-110005974/JTMCY7AJ7G4038754/ddce950560e04e509eb8531e54e481dc.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/173f-110005974/JTMCY7AJ7G4038754/3487de976ea38724a0e294bfba83c830.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/f4ba-110005974/JTMCY7AJ7G4038754/1c9bd28452d6b81b6667a05df6ee2491.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/4fe3-110005974/JTMCY7AJ7G4038754/0242daa57651e393dac745c4a863e1ae.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/380e-110005974/JTMCY7AJ7G4038754/19675cb766616d81ca407d15f8e478e8.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/24d1-110005974/JTMCY7AJ7G4038754/d5f44652ee5f1c897b1077662e3891d9.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/83bb-110005974/JTMCY7AJ7G4038754/2561e27460ede9a8ff3bdf2588256b69.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/355c-110005974/JTMCY7AJ7G4038754/73c9f04ffe9490942b23eb9ef5efed2b.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/4393-110005974/JTMCY7AJ7G4038754/b32246e5aae6fc8aae1f9077b63b626f.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/7a30-110005974/JTMCY7AJ7G4038754/5d2b3f0068761a20d0bfe87e303c0f02.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/5a73-110005974/JTMCY7AJ7G4038754/26d7e3e3c21426c827f3fd7e42da4429.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/e43d-110005974/JTMCY7AJ7G4038754/6d1a078a5be24e174138beae44c72a4f.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/8345-110005974/JTMCY7AJ7G4038754/fb2e720ea6e9f2f4e47063ff8f558752.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/fbd0-110005974/JTMCY7AJ7G4038754/5f246f2f30bfe09e66978f5179080ec7.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/f4e2-110005974/JTMCY7AJ7G4038754/9e3182c3bc4924490bb06a9db31a4052.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/504b-110005974/JTMCY7AJ7G4038754/2f5fee8c0f22071877a2650ab9eedb13.webp</url>
+    </image>
+  </listing>
+  <listing>
+    <vehicle_id>W1N4N4GB9MJ242537</vehicle_id>
+    <description>85,027 miles, Black exterior, Black interior, Automatic, 2.0L L4 DOHC 16V TURBO</description>
+    <url>https://www.fikeschevy.com/inventory/used-2021-mercedes-benz-gla-gla250-fwd-hatchback-w1n4n4gb9mj242537/</url>
+    <title>2021 Mercedes-Benz GLA 250</title>
+    <body_style>SUV</body_style>
+    <price>19189 USD</price>
+    <address format="simple">
+      <component name="addr1">771 Military St N</component>
+      <component name="city">Hamilton</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35570</component>
+      <component name="country">US</component>
+    </address>
+    <make>Mercedes-Benz</make>
+    <model>GLA 250</model>
+    <year>2021</year>
+    <vin>W1N4N4GB9MJ242537</vin>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <mileage>
+      <unit>MI</unit>
+      <value>85027</value>
+    </mileage>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>FWD</drivetrain>
+    <exterior_color>Black</exterior_color>
+    <interior_color>Black</interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <date_first_on_lot>2026-12-19</date_first_on_lot>
+    <custom_number_0>3</custom_number_0>
+    <custom_label_0>85,027 mi</custom_label_0>
+    <custom_label_2>$19,189</custom_label_2>
+    <internal_label>current</internal_label>
+    <internal_label>just-arrived</internal_label>
+    <internal_label>under-20k</internal_label>
+    <internal_label>used</internal_label>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/902f-110005974/W1N4N4GB9MJ242537/thumbnails/large/d50b47cabd33ebbd9c9a76e1a2171c6b.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/902f-110005974/W1N4N4GB9MJ242537/d50b47cabd33ebbd9c9a76e1a2171c6b.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/386b-110005974/W1N4N4GB9MJ242537/448f2e568eee87600528f233bb506c8c.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/2097-110005974/W1N4N4GB9MJ242537/8a88849b0f49cfd2a206fd0567c40f5a.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/e0b3-110005974/W1N4N4GB9MJ242537/5df2d6a26a1be52b55a9e2b9e55d21d2.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/4402-110005974/W1N4N4GB9MJ242537/cbd67cf5b507c07d9aa729c351d41ded.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/55b0-110005974/W1N4N4GB9MJ242537/e703af2064e75624244e48a0fe67679e.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/1028-110005974/W1N4N4GB9MJ242537/62fbb91d595ebe56b0b1cd5fd5617cb0.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/fab5-110005974/W1N4N4GB9MJ242537/fd181015ff4e37a63c5a32e7be8b350c.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/b78d-110005974/W1N4N4GB9MJ242537/1271bc21a208b1ee21e5a71680d7d756.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/1eaa-110005974/W1N4N4GB9MJ242537/d9b8b4d5a1285d904292e254a0dde3ce.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/7fd3-110005974/W1N4N4GB9MJ242537/969285c04d40fbb36cc2baccb76abbe5.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/6db2-110005974/W1N4N4GB9MJ242537/1e86b385c1f4535293da1e630ec6a2e2.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/4098-110005974/W1N4N4GB9MJ242537/8cb1afa34bdac3cd3490c9617b5b693f.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/48a6-110005974/W1N4N4GB9MJ242537/1b87a25d0f677618816fb1441776cf7d.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/7137-110005974/W1N4N4GB9MJ242537/2d76286f90f56d23968487a9940d5855.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/a78b-110005974/W1N4N4GB9MJ242537/200010b1b333221407b63f25e8723f5d.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/c0c8-110005974/W1N4N4GB9MJ242537/68b52aba34a6770e02c74fa64794aa27.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/2b45-110005974/W1N4N4GB9MJ242537/df0db61271700fa14ba64583d3cae0c8.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/6bd4-110005974/W1N4N4GB9MJ242537/d9fb04a547e39ee477f1070e60e3df03.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/c266-110005974/W1N4N4GB9MJ242537/a7018461d83e213da08e15b0e165aafc.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/a1a4-110005974/W1N4N4GB9MJ242537/22968918d04a332223d31e313dcc203a.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/4c70-110005974/W1N4N4GB9MJ242537/6d534bfa6a01baf339621c38986fddd3.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/3375-110005974/W1N4N4GB9MJ242537/14749b49689e165598ca2740d9b7d931.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/6b69-110005974/W1N4N4GB9MJ242537/35af4bca76d8173ff970e568e1a83391.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/528e-110005974/W1N4N4GB9MJ242537/b23821259ff5d4b3aaed0f83d26fcafe.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/4592-110005974/W1N4N4GB9MJ242537/6b54549cb903e4bf5207aa8e537876ba.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/80ce-110005974/W1N4N4GB9MJ242537/97c77859f7649aca84c2e07ce8eaf530.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/ee93-110005974/W1N4N4GB9MJ242537/ab24b06db7ff480656eadb3bd599ed95.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/bff1-110005974/W1N4N4GB9MJ242537/390ba293875d65aedcaa98e92cfb724f.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/bb80-110005974/W1N4N4GB9MJ242537/8b3b811cc5edc1a50821cbae34b8bd02.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/4b4f-110005974/W1N4N4GB9MJ242537/bd07173db12b49d0713538a3b5052d00.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/6527-110005974/W1N4N4GB9MJ242537/65c202f868d1b9932e6a2a426fce6ae7.webp</url>
     </image>
   </listing>
 </listings>

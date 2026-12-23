@@ -2,7 +2,7 @@
 <!-- Fikes Vehicles — Meta Commerce Manager automotive inventory feed -->
 <!-- Pixel ID 911722818604064 is associated with this catalog via Commerce -->
 <!-- Manager > Settings > Event Sources, not via this feed file. -->
-<!-- 16 vehicle(s) excluded from this feed for having -->
+<!-- 18 vehicle(s) excluded from this feed for having -->
 <!-- 0 real images (see inventory.json no_image_vins for the list). -->
 <!-- 0 vehicle(s) included below as availability=NOT_AVAILABLE -->
 <!-- (dropped out of the live scrape within the last 0 runs; -->
@@ -8311,6 +8311,144 @@
     </image>
   </listing>
   <listing>
+    <vehicle_id>1GNSKBKC9JR403131</vehicle_id>
+    <description>147,180 miles, BLACK exterior, JET BLACK/DARK ASH, LEATHER-APPOINTED SEAT TRIM interior, Automatic, Engine: 5.3L, V-8, SIDI, Active Fuel Mgt</description>
+    <url>https://www.fikeschevy.com/inventory/used-2018-chevrolet-tahoe-lt-four-wheel-drive-suv-1gnskbkc9jr403131/</url>
+    <title>2018 Chevrolet Tahoe</title>
+    <body_style>SUV</body_style>
+    <price>20189 USD</price>
+    <address format="simple">
+      <component name="addr1">771 Military St N</component>
+      <component name="city">Hamilton</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35570</component>
+      <component name="country">US</component>
+    </address>
+    <make>Chevrolet</make>
+    <model>Tahoe</model>
+    <year>2018</year>
+    <vin>1GNSKBKC9JR403131</vin>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <mileage>
+      <unit>MI</unit>
+      <value>147180</value>
+    </mileage>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>4X4</drivetrain>
+    <exterior_color>BLACK</exterior_color>
+    <interior_color>JET BLACK/DARK ASH, LEATHER-APPOINTED SEAT TRIM</interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <date_first_on_lot>2026-12-01</date_first_on_lot>
+    <custom_number_0>22</custom_number_0>
+    <custom_label_0>147,180 mi</custom_label_0>
+    <custom_label_2>$20,189</custom_label_2>
+    <internal_label>current</internal_label>
+    <internal_label>used</internal_label>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/fc45b5f.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/6cb6852.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/d14a2c6.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/1885dea.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/ce0d220.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/2deab60.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/77a4150.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/61d1350.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/7d1375b.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/d91198d.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/7cb4957.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/87e1700.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/00ab066.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/a886c02.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/0658bdc.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/e32bea0.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/0f4a391.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/8c92fb3.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/8b6a91d.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/06faf31.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/5022b08.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/7725c13.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/97a544c.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/3564af0.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/71e842f.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/d6a01dd.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/d57ead4.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/69a5b62.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/e7911f4.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/57c7ca5.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/e3cd7be.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/997dd74.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/3e4ee85.jpeg</url>
+    </image>
+    <image>
+      <url>https://vini.gm.com/realimages/1GNSKBKC9JR403131/339503b.jpeg</url>
+    </image>
+  </listing>
+  <listing>
     <vehicle_id>1GCGSCENXN1239152</vehicle_id>
     <description>77,664 miles, SATIN STEEL METALLIC exterior, JET BLACK, CLOTH SEAT TRIM interior, Automatic, Engine: 3.6L, 6Cyl Gas</description>
     <url>https://www.fikeschevy.com/inventory/used-2022-chevrolet-colorado-2wd-lt-rear-wheel-drive-crew-cab-1gcgscenxn1239152/</url>
@@ -8437,6 +8575,151 @@
     </image>
     <image>
       <url>https://vini.gm.com/realimages/1GCGSCENXN1239152/8413c5e.jpeg</url>
+    </image>
+  </listing>
+  <listing>
+    <vehicle_id>1N6ED1EJXNN691501</vehicle_id>
+    <description>83,677 miles, White exterior, Charcoal interior, 9 Speed Automatic, 3.8L DI DOHC 24-Valve V6</description>
+    <url>https://www.fikeschevy.com/inventory/used-2022-nissan-frontier-crew-cab-4x2-sv-auto-rwd-crew-pickup-1n6ed1ejxnn691501/</url>
+    <title>2022 Nissan Frontier</title>
+    <body_style>PICKUP</body_style>
+    <price>19189 USD</price>
+    <address format="simple">
+      <component name="addr1">771 Military St N</component>
+      <component name="city">Hamilton</component>
+      <component name="region">AL</component>
+      <component name="postal_code">35570</component>
+      <component name="country">US</component>
+    </address>
+    <make>Nissan</make>
+    <model>Frontier</model>
+    <year>2022</year>
+    <vin>1N6ED1EJXNN691501</vin>
+    <availability>AVAILABLE</availability>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <mileage>
+      <unit>MI</unit>
+      <value>83677</value>
+    </mileage>
+    <transmission>AUTOMATIC</transmission>
+    <drivetrain>RWD</drivetrain>
+    <exterior_color>White</exterior_color>
+    <interior_color>Charcoal</interior_color>
+    <vehicle_type>car_truck</vehicle_type>
+    <date_first_on_lot>2026-11-22</date_first_on_lot>
+    <custom_number_0>31</custom_number_0>
+    <custom_label_0>83,677 mi</custom_label_0>
+    <custom_label_2>$19,189</custom_label_2>
+    <internal_label>current</internal_label>
+    <internal_label>under-20k</internal_label>
+    <internal_label>used</internal_label>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/f7e2-110005974/1N6ED1EJXNN691501/thumbnails/large/369674965b00fae2770880d440f1f885.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/f7e2-110005974/1N6ED1EJXNN691501/369674965b00fae2770880d440f1f885.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/d594-110005974/1N6ED1EJXNN691501/f258f955943c369e12fd1a9df9444937.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/56bf-110005974/1N6ED1EJXNN691501/0e0d8ceca998cc8ae16f0a92fedd0995.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/7cbe-110005974/1N6ED1EJXNN691501/363e07350eca5b7b9bb28d13ee255ca0.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/4371-110005974/1N6ED1EJXNN691501/480e45b6c9be12b9c78f3304fc9f566e.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/bceb-110005974/1N6ED1EJXNN691501/640722b21b68e165d176d889ff2037c4.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/b987-110005974/1N6ED1EJXNN691501/f32098b33d60519a40ee9502b78a8c1a.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/8fff-110005974/1N6ED1EJXNN691501/c72889eeac33ae8bcbd620aded8b0fe9.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/e54c-110005974/1N6ED1EJXNN691501/ff8d3185933a9179d5e78e45446ccf49.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/635f-110005974/1N6ED1EJXNN691501/4249cccb45f69c463f2935661a286105.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/1067-110005974/1N6ED1EJXNN691501/e7af375816267ec6de2ec08ebf8e6688.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/d7ff-110005974/1N6ED1EJXNN691501/088dfc48599864f02b982d7ab024fa05.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/48f8-110005974/1N6ED1EJXNN691501/03863c6d747e2eae20d32942fcfae82e.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/d26f-110005974/1N6ED1EJXNN691501/5ac6e6994e7336e48af60240ef3a4b26.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/62ac-110005974/1N6ED1EJXNN691501/c47d106e159e75c667dcd67113d3ffc1.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/5201-110005974/1N6ED1EJXNN691501/7be2d6b0dbcc3147bd9cf96b822ec2cd.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/50c1-110005974/1N6ED1EJXNN691501/444b46bd138c724b9e39dd9fb3befb3f.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/1c7d-110005974/1N6ED1EJXNN691501/8d40f6ea7ed9749c1103d02e7d9f3f1e.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/e598-110005974/1N6ED1EJXNN691501/33f638fc98a54009533712e01d24e613.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/90d4-110005974/1N6ED1EJXNN691501/5bd44bc2ce91fd35dfe2c9153bc4e095.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/ab40-110005974/1N6ED1EJXNN691501/e01108f3dd7794f0286917a022bbda0b.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/d914-110005974/1N6ED1EJXNN691501/5bfe7cd0b497a35cbd3209c5f1a247e1.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/f204-110005974/1N6ED1EJXNN691501/df64aeb30e9e441a171bc34e65fd135b.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/98d8-110005974/1N6ED1EJXNN691501/f32eb3439f627b55e97fb8b4776d8fcc.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/41a9-110005974/1N6ED1EJXNN691501/2f750e38094f1d564ab18efcc0e80e4a.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/ba4a-110005974/1N6ED1EJXNN691501/02a467cdac4aec4ad7a9740d415b4e2c.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/95cd-110005974/1N6ED1EJXNN691501/fd0166081c1bc3e4117cc5f56c17d885.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/6b69-110005974/1N6ED1EJXNN691501/87f927f699b2ddeb107bcf7a4b7b37f8.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/9d40-110005974/1N6ED1EJXNN691501/63dd8a618da9dba4d0dee52b7bed3309.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/ae1f-110005974/1N6ED1EJXNN691501/2f757a87219e545e1767e5396f37b09e.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/a3e6-110005974/1N6ED1EJXNN691501/04994101b4ce7568c32f005564694756.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/88d0-110005974/1N6ED1EJXNN691501/d58b939826b532fb628abea15cd83711.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/6015-110005974/1N6ED1EJXNN691501/c02b95c2a7ccf64ea156720e83aea582.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/9974-110005974/1N6ED1EJXNN691501/4fb3a159f3860b82e8dad5a616e6531c.webp</url>
+    </image>
+    <image>
+      <url>https://vehicle-images.carscommerce.inc/22a0-110005974/1N6ED1EJXNN691501/de57c36c35dec3e75b3fa4a7451b2d30.webp</url>
     </image>
   </listing>
 </listings>
